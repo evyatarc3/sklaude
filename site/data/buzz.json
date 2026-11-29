@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:09:56.005Z",
+  "generatedAt": "2026-11-29T12:18:15.877Z",
   "items": [
     {
       "title": "Socratic Tutor",
@@ -44,6 +44,15 @@
       "points": 43,
       "comments": 10,
       "date": "2026-11-04",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "discussion": "https://news.ycombinator.com/item?id=50675831",
+      "points": 33,
+      "comments": 21,
+      "date": "2026-11-28",
       "source": "Hacker News"
     },
     {
@@ -161,15 +170,6 @@
       "points": 8,
       "comments": 0,
       "date": "2026-11-08",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "url": "https://fleetlayer.ai/",
-      "discussion": "https://news.ycombinator.com/item?id=50675831",
-      "points": 8,
-      "comments": 4,
-      "date": "2026-11-28",
       "source": "Hacker News"
     },
     {
@@ -353,6 +353,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "url": "https://lmwarden.com/leanprompt/audits/",
+      "discussion": "https://news.ycombinator.com/item?id=50682866",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-11-28",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: Crosshead - Working memory and persistent identity for agents",
       "url": "https://crosshead.sh/",
       "discussion": "https://news.ycombinator.com/item?id=50533967",
@@ -368,6 +377,33 @@
       "points": 3,
       "comments": 0,
       "date": "2026-11-16",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Build-from-existing – an agent skill for designing from work that exists",
+      "url": "https://github.com/ChampPhil/build-from-existing",
+      "discussion": "https://news.ycombinator.com/item?id=50681457",
+      "points": 3,
+      "comments": 1,
+      "date": "2026-11-28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+      "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+      "discussion": "https://news.ycombinator.com/item?id=50682134",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-11-28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "show-me: a coding agent skill for compact visual representations",
+      "url": "https://www.humanlayer.com/blog/show-me-skill",
+      "discussion": "https://news.ycombinator.com/item?id=50671684",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-11-27",
       "source": "Hacker News"
     },
     {
