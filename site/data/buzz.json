@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:09:12.870Z",
+  "generatedAt": "2026-12-01T21:38:34.337Z",
   "items": [
     {
       "title": "Socratic Tutor",
@@ -51,7 +51,7 @@
       "url": "https://fleetlayer.ai/",
       "discussion": "https://news.ycombinator.com/item?id=50675831",
       "points": 35,
-      "comments": 30,
+      "comments": 31,
       "date": "2026-11-28",
       "source": "Hacker News"
     },
@@ -146,6 +146,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: It's now easy to install Linux on an Android Phone – Android2linux",
+      "url": "https://github.com/android2linux/android2linux",
+      "discussion": "https://news.ycombinator.com/item?id=50593862",
+      "points": 8,
+      "comments": 2,
+      "date": "2026-11-21",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: ClawVet – Offline AST scanner and rug-pull diff for AI agent skills",
       "url": "https://clawvet.vercel.app/",
       "discussion": "https://news.ycombinator.com/item?id=50587571",
@@ -179,15 +188,6 @@
       "points": 7,
       "comments": 0,
       "date": "2026-11-15",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: It's now easy to install Linux on an Android Phone – Android2linux",
-      "url": "https://github.com/android2linux/android2linux",
-      "discussion": "https://news.ycombinator.com/item?id=50593862",
-      "points": 7,
-      "comments": 2,
-      "date": "2026-11-21",
       "source": "Hacker News"
     },
     {
@@ -281,6 +281,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Feelings on doing Advent of Code for the last time",
+      "url": "https://news.ycombinator.com/item?id=50706346",
+      "discussion": "https://news.ycombinator.com/item?id=50706346",
+      "points": 4,
+      "comments": 1,
+      "date": "2026-11-30",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: Socratui – A Socratic Tutor for the Terminal",
       "url": "https://github.com/nodo-labs-uk/socratui",
       "discussion": "https://news.ycombinator.com/item?id=50473650",
@@ -317,6 +326,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: GTM Skills – open-source go-to-market skills for Claude Code",
+      "url": "https://github.com/getrunbase/gtm-skills",
+      "discussion": "https://news.ycombinator.com/item?id=50714430",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-12-01",
+      "source": "Hacker News"
+    },
+    {
       "title": "Anatomy, a skill for Claude that draws any concept as a working 3D machine",
       "url": "https://skills.wheresryan.sh/anatomy",
       "discussion": "https://news.ycombinator.com/item?id=50392708",
@@ -335,39 +353,12 @@
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: What mistakes did AI make in your codebase?",
-      "url": "https://news.ycombinator.com/item?id=50328797",
-      "discussion": "https://news.ycombinator.com/item?id=50328797",
-      "points": 3,
-      "comments": 1,
-      "date": "2026-11-01",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
       "url": "https://lmwarden.com/leanprompt/audits/",
       "discussion": "https://news.ycombinator.com/item?id=50682866",
       "points": 3,
       "comments": 0,
       "date": "2026-11-28",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Crosshead - Working memory and persistent identity for agents",
-      "url": "https://crosshead.sh/",
-      "discussion": "https://news.ycombinator.com/item?id=50533967",
-      "points": 3,
-      "comments": 0,
-      "date": "2026-11-17",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Hosts Tray – hosts file switcher with built-in HTTPS proxy",
-      "url": "https://github.com/maxmart/hoststray",
-      "discussion": "https://news.ycombinator.com/item?id=50517001",
-      "points": 3,
-      "comments": 0,
-      "date": "2026-11-16",
       "source": "Hacker News"
     },
     {
@@ -449,6 +440,15 @@
       "points": 3,
       "comments": 0,
       "date": "2026-11-04",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Crosshead - Working memory and persistent identity for agents",
+      "url": "https://crosshead.sh/",
+      "discussion": "https://news.ycombinator.com/item?id=50533967",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-11-17",
       "source": "Hacker News"
     }
   ]
