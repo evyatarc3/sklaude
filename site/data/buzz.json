@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:38:34.337Z",
+  "generatedAt": "2026-12-03T02:48:51.465Z",
   "items": [
     {
       "title": "Socratic Tutor",
@@ -23,7 +23,7 @@
       "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
       "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
       "discussion": "https://news.ycombinator.com/item?id=50611593",
-      "points": 136,
+      "points": 137,
       "comments": 15,
       "date": "2026-11-23",
       "source": "Hacker News"
@@ -51,7 +51,7 @@
       "url": "https://fleetlayer.ai/",
       "discussion": "https://news.ycombinator.com/item?id=50675831",
       "points": 35,
-      "comments": 31,
+      "comments": 33,
       "date": "2026-11-28",
       "source": "Hacker News"
     },
@@ -191,6 +191,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+      "url": "https://codefloe.com/yeikoff/pipiti",
+      "discussion": "https://news.ycombinator.com/item?id=50733633",
+      "points": 6,
+      "comments": 2,
+      "date": "2026-12-02",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: Globalize.now – translations that land in your pull request",
       "url": "https://news.ycombinator.com/item?id=50350444",
       "discussion": "https://news.ycombinator.com/item?id=50350444",
@@ -281,24 +290,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Feelings on doing Advent of Code for the last time",
-      "url": "https://news.ycombinator.com/item?id=50706346",
-      "discussion": "https://news.ycombinator.com/item?id=50706346",
-      "points": 4,
-      "comments": 1,
-      "date": "2026-11-30",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Socratui – A Socratic Tutor for the Terminal",
-      "url": "https://github.com/nodo-labs-uk/socratui",
-      "discussion": "https://news.ycombinator.com/item?id=50473650",
-      "points": 4,
-      "comments": 0,
-      "date": "2026-11-12",
-      "source": "Hacker News"
-    },
-    {
       "title": "Agent Skills from Jane Street",
       "url": "https://github.com/janestreet/agent_skills",
       "discussion": "https://news.ycombinator.com/item?id=50429183",
@@ -314,6 +305,15 @@
       "points": 4,
       "comments": 0,
       "date": "2026-11-15",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Socratui – A Socratic Tutor for the Terminal",
+      "url": "https://github.com/nodo-labs-uk/socratui",
+      "discussion": "https://news.ycombinator.com/item?id=50473650",
+      "points": 4,
+      "comments": 0,
+      "date": "2026-11-12",
       "source": "Hacker News"
     },
     {
@@ -350,15 +350,6 @@
       "points": 3,
       "comments": 0,
       "date": "2026-11-23",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
-      "url": "https://lmwarden.com/leanprompt/audits/",
-      "discussion": "https://news.ycombinator.com/item?id=50682866",
-      "points": 3,
-      "comments": 0,
-      "date": "2026-11-28",
       "source": "Hacker News"
     },
     {
