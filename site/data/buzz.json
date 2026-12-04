@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:48:51.465Z",
+  "generatedAt": "2026-12-04T04:40:53.426Z",
   "items": [
     {
       "title": "Socratic Tutor",
@@ -50,8 +50,8 @@
       "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
       "url": "https://fleetlayer.ai/",
       "discussion": "https://news.ycombinator.com/item?id=50675831",
-      "points": 35,
-      "comments": 33,
+      "points": 36,
+      "comments": 34,
       "date": "2026-11-28",
       "source": "Hacker News"
     },
@@ -71,6 +71,15 @@
       "points": 21,
       "comments": 29,
       "date": "2026-11-24",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+      "url": "https://github.com/parterburn/even-more-gestures",
+      "discussion": "https://news.ycombinator.com/item?id=50747906",
+      "points": 20,
+      "comments": 4,
+      "date": "2026-12-03",
       "source": "Hacker News"
     },
     {
@@ -137,15 +146,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Spooler – a simple, managed message queue",
-      "url": "https://spooler.sh/",
-      "discussion": "https://news.ycombinator.com/item?id=50359936",
-      "points": 9,
-      "comments": 6,
-      "date": "2026-11-04",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: It's now easy to install Linux on an Android Phone – Android2linux",
       "url": "https://github.com/android2linux/android2linux",
       "discussion": "https://news.ycombinator.com/item?id=50593862",
@@ -200,15 +200,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Globalize.now – translations that land in your pull request",
-      "url": "https://news.ycombinator.com/item?id=50350444",
-      "discussion": "https://news.ycombinator.com/item?id=50350444",
-      "points": 6,
-      "comments": 0,
-      "date": "2026-11-03",
-      "source": "Hacker News"
-    },
-    {
       "title": "Why LSP, Why the LSP Plugin, and Why Claude Code Doesn't Save Tokens",
       "url": "https://byteask.ai/research/lsp-claude-code-cpp",
       "discussion": "https://news.ycombinator.com/item?id=50373413",
@@ -227,6 +218,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Ask HN: Freelance Programmers – Where are you pivoting?",
+      "url": "https://news.ycombinator.com/item?id=50748198",
+      "discussion": "https://news.ycombinator.com/item?id=50748198",
+      "points": 5,
+      "comments": 4,
+      "date": "2026-12-03",
+      "source": "Hacker News"
+    },
+    {
       "title": "MCP servers can now ship skills, run tasks, and more with Claude",
       "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
       "discussion": "https://news.ycombinator.com/item?id=50656110",
@@ -242,15 +242,6 @@
       "points": 5,
       "comments": 0,
       "date": "2026-11-24",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Backplane – An AI Development Environment for Hardware",
-      "url": "https://backplaneworks.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50528196",
-      "points": 5,
-      "comments": 1,
-      "date": "2026-11-17",
       "source": "Hacker News"
     },
     {
@@ -353,6 +344,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: SkillUnit – build your agent skill from your tests",
+      "url": "https://github.com/Elecash/skillunit",
+      "discussion": "https://news.ycombinator.com/item?id=50746821",
+      "points": 3,
+      "comments": 1,
+      "date": "2026-12-03",
+      "source": "Hacker News"
+    },
+    {
       "title": "Build-from-existing – an agent skill for designing from work that exists",
       "url": "https://github.com/ChampPhil/build-from-existing",
       "discussion": "https://news.ycombinator.com/item?id=50681457",
@@ -440,6 +440,15 @@
       "points": 3,
       "comments": 0,
       "date": "2026-11-17",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input",
+      "url": "https://github.com/michaeldmueller/hue-claude",
+      "discussion": "https://news.ycombinator.com/item?id=50752786",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-12-03",
       "source": "Hacker News"
     }
   ]
