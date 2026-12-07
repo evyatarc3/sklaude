@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:21:31.880Z",
+  "generatedAt": "2026-12-07T13:57:21.694Z",
   "items": [
     {
       "title": "Socratic Tutor",
@@ -42,7 +42,7 @@
       "url": "https://fleetlayer.ai/",
       "discussion": "https://news.ycombinator.com/item?id=50675831",
       "points": 36,
-      "comments": 34,
+      "comments": 35,
       "date": "2026-11-28",
       "source": "Hacker News"
     },
@@ -50,7 +50,7 @@
       "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
       "url": "https://github.com/parterburn/even-more-gestures",
       "discussion": "https://news.ycombinator.com/item?id=50747906",
-      "points": 26,
+      "points": 27,
       "comments": 6,
       "date": "2026-12-03",
       "source": "Hacker News"
@@ -281,6 +281,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: Socratui – A Socratic Tutor for the Terminal",
+      "url": "https://github.com/nodo-labs-uk/socratui",
+      "discussion": "https://news.ycombinator.com/item?id=50473650",
+      "points": 4,
+      "comments": 0,
+      "date": "2026-11-12",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: SkillUnit – build your agent skill from your tests",
       "url": "https://github.com/Elecash/skillunit",
       "discussion": "https://news.ycombinator.com/item?id=50746821",
@@ -308,15 +317,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Socratui – A Socratic Tutor for the Terminal",
-      "url": "https://github.com/nodo-labs-uk/socratui",
-      "discussion": "https://news.ycombinator.com/item?id=50473650",
-      "points": 4,
-      "comments": 0,
-      "date": "2026-11-12",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: Althar – an open-source IDE where agents review each other's work",
       "url": "https://github.com/AltharIDE/althar",
       "discussion": "https://news.ycombinator.com/item?id=50507285",
@@ -332,15 +332,6 @@
       "points": 3,
       "comments": 0,
       "date": "2026-12-01",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anatomy, a skill for Claude that draws any concept as a working 3D machine",
-      "url": "https://skills.wheresryan.sh/anatomy",
-      "discussion": "https://news.ycombinator.com/item?id=50392708",
-      "points": 3,
-      "comments": 0,
-      "date": "2026-11-06",
       "source": "Hacker News"
     },
     {
@@ -413,15 +404,6 @@
       "points": 3,
       "comments": 0,
       "date": "2026-11-14",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Less Is More UI Agent Skill",
-      "url": "https://github.com/Mendiak/less-is-more-ui",
-      "discussion": "https://news.ycombinator.com/item?id=50397450",
-      "points": 3,
-      "comments": 0,
-      "date": "2026-11-06",
       "source": "Hacker News"
     },
     {
