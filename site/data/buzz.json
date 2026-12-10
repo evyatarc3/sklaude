@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-12-09T17:13:40.920Z",
+  "generatedAt": "2026-12-10T18:42:54.255Z",
   "items": [
-    {
-      "title": "Socratic Tutor",
-      "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
-      "discussion": "https://news.ycombinator.com/item?id=50438261",
-      "points": 728,
-      "comments": 172,
-      "date": "2026-11-10",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance",
-      "discussion": "https://news.ycombinator.com/item?id=50443812",
-      "points": 449,
-      "comments": 146,
-      "date": "2026-11-10",
-      "source": "Hacker News"
-    },
     {
       "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
       "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
@@ -41,8 +23,8 @@
       "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
       "url": "https://getfrostbyte.dev/?via=hn",
       "discussion": "https://news.ycombinator.com/item?id=50802246",
-      "points": 56,
-      "comments": 37,
+      "points": 57,
+      "comments": 39,
       "date": "2026-12-07",
       "source": "Hacker News"
     },
@@ -146,20 +128,20 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: ClawVet – Offline AST scanner and rug-pull diff for AI agent skills",
-      "url": "https://clawvet.vercel.app/",
-      "discussion": "https://news.ycombinator.com/item?id=50587571",
-      "points": 8,
-      "comments": 1,
-      "date": "2026-11-21",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: It's now easy to install Linux on an Android Phone – Android2linux",
       "url": "https://github.com/android2linux/android2linux",
       "discussion": "https://news.ycombinator.com/item?id=50593862",
       "points": 8,
       "comments": 2,
+      "date": "2026-11-21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: ClawVet – Offline AST scanner and rug-pull diff for AI agent skills",
+      "url": "https://clawvet.vercel.app/",
+      "discussion": "https://news.ycombinator.com/item?id=50587571",
+      "points": 8,
+      "comments": 1,
       "date": "2026-11-21",
       "source": "Hacker News"
     },
@@ -188,6 +170,15 @@
       "points": 7,
       "comments": 0,
       "date": "2026-11-15",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+      "url": "https://codefloe.com/yeikoff/pipiti",
+      "discussion": "https://news.ycombinator.com/item?id=50733633",
+      "points": 6,
+      "comments": 2,
+      "date": "2026-12-02",
       "source": "Hacker News"
     },
     {
@@ -260,15 +251,6 @@
       "points": 4,
       "comments": 1,
       "date": "2026-12-03",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Agent Skills from Jane Street",
-      "url": "https://github.com/janestreet/agent_skills",
-      "discussion": "https://news.ycombinator.com/item?id=50429183",
-      "points": 4,
-      "comments": 0,
-      "date": "2026-11-09",
       "source": "Hacker News"
     },
     {
