@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:59:14.462Z",
+  "generatedAt": "2026-12-12T18:38:34.365Z",
   "items": [
     {
       "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
@@ -65,6 +65,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+      "url": "https://github.com/A79-ai/ampup-memory",
+      "discussion": "https://news.ycombinator.com/item?id=50856791",
+      "points": 12,
+      "comments": 7,
+      "date": "2026-12-11",
+      "source": "Hacker News"
+    },
+    {
       "title": "Claude Code Skills Now Sharable Across Teams",
       "url": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
       "discussion": "https://news.ycombinator.com/item?id=50670184",
@@ -101,15 +110,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
-      "url": "https://github.com/A79-ai/ampup-memory",
-      "discussion": "https://news.ycombinator.com/item?id=50856791",
-      "points": 9,
-      "comments": 3,
-      "date": "2026-12-11",
-      "source": "Hacker News"
-    },
-    {
       "title": "Claude Code Mode Internals",
       "url": "https://muthuishere.medium.com/code-mode-internals-and-adapting-them-for-your-clis-and-agent-skills-3a9ae4c9782f",
       "discussion": "https://news.ycombinator.com/item?id=50610977",
@@ -143,15 +143,6 @@
       "points": 8,
       "comments": 1,
       "date": "2026-11-21",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Ramasite, a Self-Contained Laravel/Filament/SQLite CMS",
-      "url": "https://github.com/DaleFranks/ramasite",
-      "discussion": "https://news.ycombinator.com/item?id=50462469",
-      "points": 8,
-      "comments": 2,
-      "date": "2026-11-12",
       "source": "Hacker News"
     },
     {
@@ -386,6 +377,15 @@
       "points": 3,
       "comments": 0,
       "date": "2026-11-14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+      "url": "https://getresident.app",
+      "discussion": "https://news.ycombinator.com/item?id=50732905",
+      "points": 3,
+      "comments": 2,
+      "date": "2026-12-02",
       "source": "Hacker News"
     },
     {
