@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:34:57.150Z",
+  "generatedAt": "2026-12-16T14:47:11.850Z",
   "items": [
     {
       "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
@@ -14,7 +14,7 @@
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "url": "https://news.ycombinator.com/item?id=50891739",
       "discussion": "https://news.ycombinator.com/item?id=50891739",
-      "points": 82,
+      "points": 83,
       "comments": 45,
       "date": "2026-12-14",
       "source": "Hacker News"
@@ -71,6 +71,15 @@
       "points": 16,
       "comments": 6,
       "date": "2026-11-23",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Genesis Map – Visualize your agent's changes. See where they can break",
+      "url": "https://github.com/GenesisAgentInfra/genesis",
+      "discussion": "https://news.ycombinator.com/item?id=50623965",
+      "points": 14,
+      "comments": 1,
+      "date": "2026-11-24",
       "source": "Hacker News"
     },
     {
