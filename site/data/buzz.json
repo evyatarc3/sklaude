@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:43:25.477Z",
+  "generatedAt": "2026-12-21T11:06:27.987Z",
   "items": [
     {
       "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
@@ -15,7 +15,7 @@
       "url": "https://news.ycombinator.com/item?id=50891739",
       "discussion": "https://news.ycombinator.com/item?id=50891739",
       "points": 83,
-      "comments": 50,
+      "comments": 51,
       "date": "2026-12-14",
       "source": "Hacker News"
     },
@@ -24,7 +24,7 @@
       "url": "https://getfrostbyte.dev/?via=hn",
       "discussion": "https://news.ycombinator.com/item?id=50802246",
       "points": 58,
-      "comments": 39,
+      "comments": 40,
       "date": "2026-12-07",
       "source": "Hacker News"
     },
@@ -137,15 +137,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: ClawVet – Offline AST scanner and rug-pull diff for AI agent skills",
-      "url": "https://clawvet.vercel.app/",
-      "discussion": "https://news.ycombinator.com/item?id=50587571",
-      "points": 8,
-      "comments": 1,
-      "date": "2026-11-21",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
       "url": "https://github.com/EveningStudy/verre",
       "discussion": "https://news.ycombinator.com/item?id=50801595",
@@ -155,12 +146,30 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+      "url": "https://128.computer",
+      "discussion": "https://news.ycombinator.com/item?id=50884859",
+      "points": 7,
+      "comments": 0,
+      "date": "2026-12-14",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
       "url": "https://codefloe.com/yeikoff/pipiti",
       "discussion": "https://news.ycombinator.com/item?id=50733633",
       "points": 6,
       "comments": 2,
       "date": "2026-12-02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Owl my fork of Proton's Lumo Code",
+      "url": "https://github.com/NemesisHubris/owl",
+      "discussion": "https://news.ycombinator.com/item?id=50871130",
+      "points": 6,
+      "comments": 2,
+      "date": "2026-12-12",
       "source": "Hacker News"
     },
     {
@@ -179,15 +188,6 @@
       "points": 5,
       "comments": 0,
       "date": "2026-11-24",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
-      "url": "https://superglass.dev/",
-      "discussion": "https://news.ycombinator.com/item?id=50882732",
-      "points": 5,
-      "comments": 0,
-      "date": "2026-12-13",
       "source": "Hacker News"
     },
     {
@@ -218,15 +218,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Owl my fork of Proton's Lumo Code",
-      "url": "https://github.com/NemesisHubris/owl",
-      "discussion": "https://news.ycombinator.com/item?id=50871130",
-      "points": 5,
-      "comments": 2,
-      "date": "2026-12-12",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI",
       "url": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
       "discussion": "https://news.ycombinator.com/item?id=50937849",
@@ -254,6 +245,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+      "url": "https://aiunderstanding.org/agents",
+      "discussion": "https://news.ycombinator.com/item?id=50981977",
+      "points": 4,
+      "comments": 2,
+      "date": "2026-12-20",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: SkillUnit – build your agent skill from your tests",
       "url": "https://github.com/Elecash/skillunit",
       "discussion": "https://news.ycombinator.com/item?id=50746821",
@@ -263,21 +263,21 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
-      "url": "https://128.computer",
-      "discussion": "https://news.ycombinator.com/item?id=50884859",
-      "points": 4,
-      "comments": 0,
-      "date": "2026-12-14",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: PiChamber, one Pi coding agent session on desktop, browser and phone",
       "url": "https://github.com/RyderAsKing/PiChamber",
       "discussion": "https://news.ycombinator.com/item?id=50814377",
       "points": 4,
       "comments": 0,
       "date": "2026-12-08",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude writing skills vs. Gemini writing skills",
+      "url": "https://news.ycombinator.com/item?id=50953592",
+      "discussion": "https://news.ycombinator.com/item?id=50953592",
+      "points": 3,
+      "comments": 2,
+      "date": "2026-12-18",
       "source": "Hacker News"
     },
     {

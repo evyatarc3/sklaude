@@ -1,0 +1,1 @@
+{"repo":"shifulegend/claude-ready","branch":"main","skills":{"skills/claude-ready":{"description":"Audits a repository and scaffolds lean Claude Code configuration (CLAUDE.md, path-scoped .claude/rules/, and .claude/settings.json permissions and hooks).","files":["SKILL.md"],"fileCount":1}}}
