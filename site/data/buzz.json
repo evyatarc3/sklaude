@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-21T11:06:27.987Z",
+  "generatedAt": "2026-12-22T10:38:31.855Z",
   "items": [
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "discussion": "https://news.ycombinator.com/item?id=50992330",
+      "points": 314,
+      "comments": 91,
+      "date": "2026-12-21",
+      "source": "Hacker News"
+    },
     {
       "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
       "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
@@ -17,6 +26,15 @@
       "points": 83,
       "comments": 51,
       "date": "2026-12-14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "discussion": "https://news.ycombinator.com/item?id=51001491",
+      "points": 79,
+      "comments": 7,
+      "date": "2026-12-22",
       "source": "Hacker News"
     },
     {
@@ -128,12 +146,12 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: It's now easy to install Linux on an Android Phone – Android2linux",
-      "url": "https://github.com/android2linux/android2linux",
-      "discussion": "https://news.ycombinator.com/item?id=50593862",
-      "points": 8,
-      "comments": 2,
-      "date": "2026-11-21",
+      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+      "url": "https://128.computer",
+      "discussion": "https://news.ycombinator.com/item?id=50884859",
+      "points": 9,
+      "comments": 0,
+      "date": "2026-12-14",
       "source": "Hacker News"
     },
     {
@@ -143,24 +161,6 @@
       "points": 7,
       "comments": 3,
       "date": "2026-12-07",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
-      "url": "https://128.computer",
-      "discussion": "https://news.ycombinator.com/item?id=50884859",
-      "points": 7,
-      "comments": 0,
-      "date": "2026-12-14",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
-      "url": "https://codefloe.com/yeikoff/pipiti",
-      "discussion": "https://news.ycombinator.com/item?id=50733633",
-      "points": 6,
-      "comments": 2,
-      "date": "2026-12-02",
       "source": "Hacker News"
     },
     {
@@ -276,7 +276,7 @@
       "url": "https://news.ycombinator.com/item?id=50953592",
       "discussion": "https://news.ycombinator.com/item?id=50953592",
       "points": 3,
-      "comments": 2,
+      "comments": 3,
       "date": "2026-12-18",
       "source": "Hacker News"
     },
@@ -359,15 +359,6 @@
       "points": 3,
       "comments": 0,
       "date": "2026-11-24",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
-      "url": "https://getresident.app",
-      "discussion": "https://news.ycombinator.com/item?id=50732905",
-      "points": 3,
-      "comments": 2,
-      "date": "2026-12-02",
       "source": "Hacker News"
     },
     {
