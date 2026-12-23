@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T10:38:31.855Z",
+  "generatedAt": "2026-12-23T10:33:55.699Z",
   "items": [
     {
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "discussion": "https://news.ycombinator.com/item?id=50992330",
-      "points": 314,
-      "comments": 91,
+      "points": 333,
+      "comments": 101,
       "date": "2026-12-21",
       "source": "Hacker News"
     },
@@ -20,21 +20,21 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "discussion": "https://news.ycombinator.com/item?id=51001491",
+      "points": 138,
+      "comments": 25,
+      "date": "2026-12-22",
+      "source": "Hacker News"
+    },
+    {
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "url": "https://news.ycombinator.com/item?id=50891739",
       "discussion": "https://news.ycombinator.com/item?id=50891739",
       "points": 83,
       "comments": 51,
       "date": "2026-12-14",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "discussion": "https://news.ycombinator.com/item?id=51001491",
-      "points": 79,
-      "comments": 7,
-      "date": "2026-12-22",
       "source": "Hacker News"
     },
     {
@@ -83,15 +83,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: KradleBench – Multi-agent AI evals in Minecraft",
-      "url": "https://www.kradle.ai?1",
-      "discussion": "https://news.ycombinator.com/item?id=50608604",
-      "points": 16,
-      "comments": 6,
-      "date": "2026-11-23",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: Genesis Map – Visualize your agent's changes. See where they can break",
       "url": "https://github.com/GenesisAgentInfra/genesis",
       "discussion": "https://news.ycombinator.com/item?id=50623965",
@@ -128,6 +119,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+      "url": "https://128.computer",
+      "discussion": "https://news.ycombinator.com/item?id=50884859",
+      "points": 11,
+      "comments": 0,
+      "date": "2026-12-14",
+      "source": "Hacker News"
+    },
+    {
       "title": "Toolfence-scan – static checks for Cursor/Claude/Copilot skills",
       "url": "https://github.com/StockGorilla/skill-scan",
       "discussion": "https://news.ycombinator.com/item?id=50622631",
@@ -146,12 +146,12 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
-      "url": "https://128.computer",
-      "discussion": "https://news.ycombinator.com/item?id=50884859",
-      "points": 9,
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "discussion": "https://news.ycombinator.com/item?id=51017954",
+      "points": 8,
       "comments": 0,
-      "date": "2026-12-14",
+      "date": "2026-12-23",
       "source": "Hacker News"
     },
     {
@@ -161,6 +161,33 @@
       "points": 7,
       "comments": 3,
       "date": "2026-12-07",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Are SKILL.md files still worth it?",
+      "url": "https://news.ycombinator.com/item?id=51016505",
+      "discussion": "https://news.ycombinator.com/item?id=51016505",
+      "points": 7,
+      "comments": 5,
+      "date": "2026-12-23",
+      "source": "Hacker News"
+    },
+    {
+      "title": "CharAI: 2D character animation engine and AI agent skill",
+      "url": "https://github.com/riponcm/CharAI",
+      "discussion": "https://news.ycombinator.com/item?id=51017738",
+      "points": 6,
+      "comments": 0,
+      "date": "2026-12-23",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "discussion": "https://news.ycombinator.com/item?id=51005759",
+      "points": 6,
+      "comments": 0,
+      "date": "2026-12-22",
       "source": "Hacker News"
     },
     {
@@ -215,6 +242,15 @@
       "points": 5,
       "comments": 0,
       "date": "2026-12-14",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+      "url": "https://bento.threedots.tech/",
+      "discussion": "https://news.ycombinator.com/item?id=51007067",
+      "points": 5,
+      "comments": 3,
+      "date": "2026-12-22",
       "source": "Hacker News"
     },
     {
@@ -323,6 +359,15 @@
       "points": 3,
       "comments": 1,
       "date": "2026-11-28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Pollen – Pin your coding agent's skills to a commit",
+      "url": "https://github.com/groupbees/pollen",
+      "discussion": "https://news.ycombinator.com/item?id=51004524",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-12-22",
       "source": "Hacker News"
     },
     {
