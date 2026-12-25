@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:48:27.526Z",
+  "generatedAt": "2026-12-25T10:55:26.374Z",
   "items": [
     {
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
@@ -14,7 +14,7 @@
       "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
       "url": "https://github.com/day50-dev/unrefuse",
       "discussion": "https://news.ycombinator.com/item?id=51001491",
-      "points": 142,
+      "points": 143,
       "comments": 27,
       "date": "2026-12-22",
       "source": "Hacker News"
@@ -62,15 +62,6 @@
       "points": 27,
       "comments": 6,
       "date": "2026-12-03",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Keeping faces and features consistent across 24 AI-driven comic pages",
-      "url": "https://joonoo.art/create-comic",
-      "discussion": "https://news.ycombinator.com/item?id=50631791",
-      "points": 21,
-      "comments": 29,
-      "date": "2026-11-24",
       "source": "Hacker News"
     },
     {
@@ -200,15 +191,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "discussion": "https://news.ycombinator.com/item?id=50632503",
-      "points": 5,
-      "comments": 0,
-      "date": "2026-11-24",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
       "url": "https://superglass.dev/",
       "discussion": "https://news.ycombinator.com/item?id=50882732",
@@ -224,15 +206,6 @@
       "points": 5,
       "comments": 0,
       "date": "2026-12-03",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Wakeshift – Open-Source MCP Events for Claude Code, Codex and More",
-      "url": "https://github.com/wakeshift/server",
-      "discussion": "https://news.ycombinator.com/item?id=50634239",
-      "points": 5,
-      "comments": 1,
-      "date": "2026-11-24",
       "source": "Hacker News"
     },
     {
@@ -260,15 +233,6 @@
       "points": 4,
       "comments": 0,
       "date": "2026-12-10",
-      "source": "Hacker News"
-    },
-    {
-      "title": "My coding agent kept saying \"done\" on images it never looked at",
-      "url": "https://github.com/abdiraimov-otabek/claude-code-og-image-skill",
-      "discussion": "https://news.ycombinator.com/item?id=50640365",
-      "points": 4,
-      "comments": 0,
-      "date": "2026-11-25",
       "source": "Hacker News"
     },
     {
@@ -344,6 +308,24 @@
       "source": "Hacker News"
     },
     {
+      "title": "Ask HN: Will next-gen models need to RL on theory of mind of other models",
+      "url": "https://news.ycombinator.com/item?id=50843208",
+      "discussion": "https://news.ycombinator.com/item?id=50843208",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-12-10",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "url": "https://lmwarden.com/leanprompt/audits/",
+      "discussion": "https://news.ycombinator.com/item?id=50682866",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-11-28",
+      "source": "Hacker News"
+    },
+    {
       "title": "We have a problem with agent skills describing APIs",
       "url": "https://skillunit.dev/benchmarks/",
       "discussion": "https://news.ycombinator.com/item?id=50853381",
@@ -398,15 +380,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Competitive Intel analysis from 20-skill agent pipeline",
-      "url": "https://www.vybe.build/competitor-analysis",
-      "discussion": "https://news.ycombinator.com/item?id=50632891",
-      "points": 3,
-      "comments": 0,
-      "date": "2026-11-24",
-      "source": "Hacker News"
-    },
-    {
       "title": "A Claude Code plugin for people who miss coding",
       "url": "https://github.com/goran-devetak/TaskTrail",
       "discussion": "https://news.ycombinator.com/item?id=51024667",
@@ -422,15 +395,6 @@
       "points": 3,
       "comments": 0,
       "date": "2026-12-18",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Has anyone else had Codex capabilities arbitrarily restricted overnight?",
-      "url": "https://news.ycombinator.com/item?id=51033310",
-      "discussion": "https://news.ycombinator.com/item?id=51033310",
-      "points": 3,
-      "comments": 1,
-      "date": "2026-12-24",
       "source": "Hacker News"
     }
   ]
