@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-26T10:23:47.015Z",
+  "generatedAt": "2026-12-27T10:40:47.984Z",
   "items": [
+    {
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "discussion": "https://news.ycombinator.com/item?id=51062162",
+      "points": 589,
+      "comments": 301,
+      "date": "2026-12-26",
+      "source": "Hacker News"
+    },
     {
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
@@ -14,8 +23,8 @@
       "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
       "url": "https://github.com/day50-dev/unrefuse",
       "discussion": "https://news.ycombinator.com/item?id=51001491",
-      "points": 143,
-      "comments": 27,
+      "points": 144,
+      "comments": 28,
       "date": "2026-12-22",
       "source": "Hacker News"
     },
@@ -24,7 +33,7 @@
       "url": "https://news.ycombinator.com/item?id=50891739",
       "discussion": "https://news.ycombinator.com/item?id=50891739",
       "points": 84,
-      "comments": 52,
+      "comments": 53,
       "date": "2026-12-14",
       "source": "Hacker News"
     },
@@ -35,6 +44,15 @@
       "points": 58,
       "comments": 40,
       "date": "2026-12-07",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "url": "https://news.ycombinator.com/item?id=51067587",
+      "discussion": "https://news.ycombinator.com/item?id=51067587",
+      "points": 44,
+      "comments": 63,
+      "date": "2026-12-26",
       "source": "Hacker News"
     },
     {
@@ -65,21 +83,21 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+      "url": "https://128.computer",
+      "discussion": "https://news.ycombinator.com/item?id=50884859",
+      "points": 14,
+      "comments": 0,
+      "date": "2026-12-14",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
       "url": "https://github.com/A79-ai/ampup-memory",
       "discussion": "https://news.ycombinator.com/item?id=50856791",
       "points": 13,
       "comments": 11,
       "date": "2026-12-11",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
-      "url": "https://128.computer",
-      "discussion": "https://news.ycombinator.com/item?id=50884859",
-      "points": 13,
-      "comments": 0,
-      "date": "2026-12-14",
       "source": "Hacker News"
     },
     {
@@ -182,15 +200,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "discussion": "https://news.ycombinator.com/item?id=50656110",
-      "points": 5,
-      "comments": 0,
-      "date": "2026-11-26",
-      "source": "Hacker News"
-    },
-    {
       "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
       "url": "https://superglass.dev/",
       "discussion": "https://news.ycombinator.com/item?id=50882732",
@@ -242,24 +251,6 @@
       "points": 4,
       "comments": 2,
       "date": "2026-12-20",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Unc – Moving coding agents to a web app works surprisingly well",
-      "url": "https://github.com/uncooks/unc",
-      "discussion": "https://news.ycombinator.com/item?id=50897093",
-      "points": 4,
-      "comments": 3,
-      "date": "2026-12-14",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Feelings on doing Advent of Code for the last time",
-      "url": "https://news.ycombinator.com/item?id=50706346",
-      "discussion": "https://news.ycombinator.com/item?id=50706346",
-      "points": 4,
-      "comments": 1,
-      "date": "2026-11-30",
       "source": "Hacker News"
     },
     {
@@ -317,15 +308,6 @@
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: Will next-gen models need to RL on theory of mind of other models",
-      "url": "https://news.ycombinator.com/item?id=50843208",
-      "discussion": "https://news.ycombinator.com/item?id=50843208",
-      "points": 3,
-      "comments": 0,
-      "date": "2026-12-10",
-      "source": "Hacker News"
-    },
-    {
       "title": "We have a problem with agent skills describing APIs",
       "url": "https://skillunit.dev/benchmarks/",
       "discussion": "https://news.ycombinator.com/item?id=50853381",
@@ -341,6 +323,15 @@
       "points": 3,
       "comments": 1,
       "date": "2026-11-28",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Malicious Agent Skills on Skills.sh: Vet Every Skill Before You Install It",
+      "url": "https://blog.herlein.com/post/malicious-agent-skills-skills-sh/",
+      "discussion": "https://news.ycombinator.com/item?id=51060459",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-12-26",
       "source": "Hacker News"
     },
     {
