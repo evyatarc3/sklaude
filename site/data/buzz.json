@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T11:58:56.588Z",
+  "generatedAt": "2026-12-29T11:31:48.620Z",
   "items": [
     {
       "title": "If using Opus 5.6, check your projects and skills with a different provider",
       "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
       "discussion": "https://news.ycombinator.com/item?id=51062162",
-      "points": 628,
-      "comments": 331,
+      "points": 633,
+      "comments": 334,
       "date": "2026-12-26",
       "source": "Hacker News"
     },
@@ -41,8 +41,8 @@
       "title": "Ask HN: What skills do you want to develop or improve in 2027?",
       "url": "https://news.ycombinator.com/item?id=51067587",
       "discussion": "https://news.ycombinator.com/item?id=51067587",
-      "points": 60,
-      "comments": 68,
+      "points": 63,
+      "comments": 73,
       "date": "2026-12-26",
       "source": "Hacker News"
     },
@@ -119,6 +119,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "CharAI: 2D character animation engine and AI agent skill",
+      "url": "https://github.com/riponcm/CharAI",
+      "discussion": "https://news.ycombinator.com/item?id=51017738",
+      "points": 7,
+      "comments": 0,
+      "date": "2026-12-23",
+      "source": "Hacker News"
+    },
+    {
       "title": "Ask HN: Are SKILL.md files still worth it?",
       "url": "https://news.ycombinator.com/item?id=51016505",
       "discussion": "https://news.ycombinator.com/item?id=51016505",
@@ -143,15 +152,6 @@
       "points": 6,
       "comments": 0,
       "date": "2026-12-21",
-      "source": "Hacker News"
-    },
-    {
-      "title": "CharAI: 2D character animation engine and AI agent skill",
-      "url": "https://github.com/riponcm/CharAI",
-      "discussion": "https://news.ycombinator.com/item?id=51017738",
-      "points": 6,
-      "comments": 0,
-      "date": "2026-12-23",
       "source": "Hacker News"
     },
     {
@@ -188,6 +188,15 @@
       "points": 5,
       "comments": 0,
       "date": "2026-12-13",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Job-outreach: agent skill that checks if a remote job is open to you",
+      "url": "https://github.com/Sanoy24/job-outreach-skill",
+      "discussion": "https://news.ycombinator.com/item?id=51099929",
+      "points": 5,
+      "comments": 1,
+      "date": "2026-12-29",
       "source": "Hacker News"
     },
     {
@@ -276,7 +285,7 @@
       "url": "https://news.ycombinator.com/item?id=51047992",
       "discussion": "https://news.ycombinator.com/item?id=51047992",
       "points": 4,
-      "comments": 2,
+      "comments": 3,
       "date": "2026-12-25",
       "source": "Hacker News"
     },
@@ -317,21 +326,21 @@
       "source": "Hacker News"
     },
     {
+      "title": "Ask HN: Will next-gen models need to RL on theory of mind of other models",
+      "url": "https://news.ycombinator.com/item?id=50843208",
+      "discussion": "https://news.ycombinator.com/item?id=50843208",
+      "points": 3,
+      "comments": 0,
+      "date": "2026-12-10",
+      "source": "Hacker News"
+    },
+    {
       "title": "We have a problem with agent skills describing APIs",
       "url": "https://skillunit.dev/benchmarks/",
       "discussion": "https://news.ycombinator.com/item?id=50853381",
       "points": 3,
       "comments": 1,
       "date": "2026-12-11",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Build-from-existing – an agent skill for designing from work that exists",
-      "url": "https://github.com/ChampPhil/build-from-existing",
-      "discussion": "https://news.ycombinator.com/item?id=50681457",
-      "points": 3,
-      "comments": 1,
-      "date": "2026-11-28",
       "source": "Hacker News"
     },
     {
@@ -359,24 +368,6 @@
       "points": 3,
       "comments": 0,
       "date": "2026-12-04",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
-      "url": "https://deepwissen.com/articles/why-i-built-preflight/",
-      "discussion": "https://news.ycombinator.com/item?id=50682134",
-      "points": 3,
-      "comments": 0,
-      "date": "2026-11-28",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Catervas- Each project gets a separate agent with unique skills and connectors",
-      "url": "https://github.com/abdshaat/Catervas",
-      "discussion": "https://news.ycombinator.com/item?id=51025416",
-      "points": 3,
-      "comments": 1,
-      "date": "2026-12-23",
       "source": "Hacker News"
     },
     {
