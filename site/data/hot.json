@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T11:31:48.620Z",
+ "generatedAt": "2026-12-30T11:06:37.723Z",
  "note": "Top lists from the Skills Radar index. Full searchable index: index.json (format in README).",
  "hot": [
   {
@@ -7,8 +7,8 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "path": ".claude/skills/banner-design",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/banner-design",
-   "stars": 175342,
-   "gain7d": 8696,
+   "stars": 176203,
+   "gain7d": 8345,
    "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print…",
    "categories": [
     "marketing",
@@ -23,8 +23,8 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "path": ".claude/skills/brand",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/brand",
-   "stars": 175342,
-   "gain7d": 8696,
+   "stars": 176203,
+   "gain7d": 8345,
    "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
    "categories": [
     "frontend"
@@ -39,8 +39,8 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "path": ".claude/skills/design-system",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/design-system",
-   "stars": 175342,
-   "gain7d": 8696,
+   "stars": 176203,
+   "gain7d": 8345,
    "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
    "categories": [
     "frontend"
@@ -55,8 +55,8 @@
    "repo": "morluto/rea",
    "path": ".agents/skills/reverse-engineer-anything",
    "url": "https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything",
-   "stars": 514913,
-   "gain7d": 7634,
+   "stars": 516432,
+   "gain7d": 8066,
    "description": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or…",
    "categories": [
     "dev"
@@ -71,8 +71,8 @@
    "repo": "morluto/rea",
    "path": ".agents/skills/rea-analysis-optimization",
    "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-analysis-optimization",
-   "stars": 514913,
-   "gain7d": 7634,
+   "stars": 516432,
+   "gain7d": 8066,
    "description": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and Evidence. Use for analysis bottlenecks and cache or query design; CI/test-suite optimization belongs to rea-ci-tests-audit.",
    "categories": [
     "testing"
@@ -85,8 +85,8 @@
    "repo": "morluto/rea",
    "path": ".agents/skills/rea-artifact-format",
    "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-artifact-format",
-   "stars": 514913,
-   "gain7d": 7634,
+   "stars": 516432,
+   "gain7d": 8066,
    "description": "Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.",
    "categories": [
     "media"
@@ -99,8 +99,8 @@
    "repo": "Panniantong/Agent-Reach",
    "path": "agent_reach/skill",
    "url": "https://github.com/Panniantong/Agent-Reach/tree/main/agent_reach/skill",
-   "stars": 129512,
-   "gain7d": 6652,
+   "stars": 130952,
+   "gain7d": 7854,
    "description": "只读读取各平台内容：搜索、读帖、看评论、取字幕、查行情和职位。 Use when 用户提到或贴出链接：小红书/xiaohongshu、B站/bilibili、Twitter/X、Reddit、 YouTube（字幕、转录）、GitHub、V2EX、雪球/股票行情、LinkedIn/Boss直聘 职位、 Instagram、Facebook、小宇宙播客；或说\"帮我搜/看看/读一下这个链接\"而自带网页搜索/读取不可用、失败或拿不到正文； 或要安装、加上/去掉某个平台、登录/退出、看状态、更新、卸载 Agent Reach。 不做：发帖、评论、点赞、私信等任何写操作；不替用户登录、不索要密码。…",
    "categories": [
     "marketing"
@@ -113,8 +113,8 @@
    "repo": "mattpocock/skills",
    "path": "skills/engineering/ask-matt",
    "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/ask-matt",
-   "stars": 360005,
-   "gain7d": 4978,
+   "stars": 361589,
+   "gain7d": 5781,
    "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
    "categories": [
     "other"
@@ -129,8 +129,8 @@
    "repo": "mattpocock/skills",
    "path": "skills/engineering/code-review",
    "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review",
-   "stars": 360005,
-   "gain7d": 4978,
+   "stars": 361589,
+   "gain7d": 5781,
    "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them…",
    "categories": [
     "dev"
@@ -143,8 +143,8 @@
    "repo": "mattpocock/skills",
    "path": "skills/engineering/codebase-design",
    "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design",
-   "stars": 360005,
-   "gain7d": 4978,
+   "stars": 361589,
+   "gain7d": 5781,
    "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
    "categories": [
     "frontend"
@@ -157,8 +157,8 @@
    "repo": "affaan-m/ECC",
    "path": ".agents/skills/agent-introspection-debugging",
    "url": "https://github.com/affaan-m/ECC/tree/main/.agents/skills/agent-introspection-debugging",
-   "stars": 331384,
-   "gain7d": 4832,
+   "stars": 331942,
+   "gain7d": 4812,
    "description": "Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports. Use when an agent run fails and you need a reproducible diagnosis instead of a retry.",
    "categories": [
     "dev"
@@ -171,8 +171,8 @@
    "repo": "affaan-m/ECC",
    "path": ".agents/skills/agent-sort",
    "url": "https://github.com/affaan-m/ECC/tree/main/.agents/skills/agent-sort",
-   "stars": 331384,
-   "gain7d": 4832,
+   "stars": 331942,
+   "gain7d": 4812,
    "description": "Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras into DAILY vs LIBRARY buckets using parallel repo-aware review passes. Use when ECC should be trimmed to what a project actually needs instead of loading the full bundle.",
    "categories": [
     "ai"
@@ -185,8 +185,8 @@
    "repo": "affaan-m/ECC",
    "path": ".agents/skills/api-design",
    "url": "https://github.com/affaan-m/ECC/tree/main/.agents/skills/api-design",
-   "stars": 331384,
-   "gain7d": 4832,
+   "stars": 331942,
+   "gain7d": 4812,
    "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when designing or reviewing REST endpoints, resource names, status codes, pagination, or versioning.",
    "categories": [
     "frontend"
@@ -197,30 +197,12 @@
    ]
   },
   {
-   "name": "popost",
-   "repo": "PopostAI/popost",
-   "path": "skills/popost",
-   "url": "https://github.com/PopostAI/popost/tree/main/skills/popost",
-   "stars": 12769,
-   "gain7d": 4373,
-   "description": "Reproduce reference videos with new content; create, reproduce and edit social image posts; save supported social links to My Inspirations. Use for video remakes, single-image posts, carousels, editable canvas/Studio projects and inspiration saving from TikTok, Instagram, X, Xiaohongshu, Douyin…",
-   "categories": [
-    "marketing",
-    "media"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts",
-    "secrets"
-   ]
-  },
-  {
    "name": "captions-overlay",
    "repo": "heygen-com/hyperframes",
    "path": ".agents/skills/captions-overlay",
    "url": "https://github.com/heygen-com/hyperframes/tree/main/.agents/skills/captions-overlay",
-   "stars": 115996,
-   "gain7d": 4210,
+   "stars": 116667,
+   "gain7d": 4166,
    "description": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video…",
    "categories": [
     "media"
@@ -233,8 +215,8 @@
    "repo": "heygen-com/hyperframes",
    "path": ".agents/skills/changelog-video",
    "url": "https://github.com/heygen-com/hyperframes/tree/main/.agents/skills/changelog-video",
-   "stars": 115996,
-   "gain7d": 4210,
+   "stars": 116667,
+   "gain7d": 4166,
    "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained…",
    "categories": [
     "frontend"
@@ -249,8 +231,8 @@
    "repo": "heygen-com/hyperframes",
    "path": ".agents/skills/cut-the-curve",
    "url": "https://github.com/heygen-com/hyperframes/tree/main/.agents/skills/cut-the-curve",
-   "stars": 115996,
-   "gain7d": 4210,
+   "stars": 116667,
+   "gain7d": 4166,
    "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow…",
    "categories": [
     "docs"
@@ -259,12 +241,30 @@
    "flags": []
   },
   {
+   "name": "popost",
+   "repo": "PopostAI/popost",
+   "path": "skills/popost",
+   "url": "https://github.com/PopostAI/popost/tree/main/skills/popost",
+   "stars": 13479,
+   "gain7d": 4089,
+   "description": "Reproduce reference videos with new content; create, reproduce and edit social image posts; save supported social links to My Inspirations. Use for video remakes, single-image posts, carousels, editable canvas/Studio projects and inspiration saving from TikTok, Instagram, X, Xiaohongshu, Douyin…",
+   "categories": [
+    "marketing",
+    "media"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts",
+    "secrets"
+   ]
+  },
+  {
    "name": "ponytail-audit",
    "repo": "DietrichGebert/ponytail",
    "path": ".openclaw/skills/ponytail-audit",
    "url": "https://github.com/DietrichGebert/ponytail/tree/main/.openclaw/skills/ponytail-audit",
-   "stars": 221529,
-   "gain7d": 3521,
+   "stars": 222251,
+   "gain7d": 3696,
    "description": "Quality audit of the whole repo: bugs, security, real load, missing tests, speed, and what to delete. Most important first.",
    "categories": [
     "testing"
@@ -277,8 +277,8 @@
    "repo": "DietrichGebert/ponytail",
    "path": ".openclaw/skills/ponytail-debt",
    "url": "https://github.com/DietrichGebert/ponytail/tree/main/.openclaw/skills/ponytail-debt",
-   "stars": 221529,
-   "gain7d": 3521,
+   "stars": 222251,
+   "gain7d": 3696,
    "description": "Harvest every shortcut: comment into one debt ledger, so deferrals get tracked instead of forgotten. One-shot report.",
    "categories": [
     "ai"
@@ -291,8 +291,8 @@
    "repo": "DietrichGebert/ponytail",
    "path": ".openclaw/skills/ponytail-gain",
    "url": "https://github.com/DietrichGebert/ponytail/tree/main/.openclaw/skills/ponytail-gain",
-   "stars": 221529,
-   "gain7d": 3521,
+   "stars": 222251,
+   "gain7d": 3696,
    "description": "Show ponytail measured impact as a scoreboard: less code, less cost, more speed, from the agentic benchmark averages. One-shot display.",
    "categories": [
     "ai"
@@ -301,12 +301,60 @@
    "flags": []
   },
   {
+   "name": "100x-adhd",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "path": "plugins/100x/skills/100x-adhd",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/plugins/100x/skills/100x-adhd",
+   "stars": 12390,
+   "gain7d": 3234,
+   "description": "Get a short update and one decision at a time for this conversation.",
+   "categories": [
+    "ai"
+   ],
+   "risk": "medium",
+   "flags": [
+    "secrets"
+   ]
+  },
+  {
+   "name": "100x-continue",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "path": "plugins/100x/skills/100x-continue",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/plugins/100x/skills/100x-continue",
+   "stars": 12390,
+   "gain7d": 3234,
+   "description": "Inspect a paused project, confirm the next step and pick up the work you choose.",
+   "categories": [
+    "ai"
+   ],
+   "risk": "medium",
+   "flags": [
+    "secrets"
+   ]
+  },
+  {
+   "name": "100x-cook",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "path": "plugins/100x/skills/100x-cook",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/plugins/100x/skills/100x-cook",
+   "stars": 12390,
+   "gain7d": 3234,
+   "description": "Turn a product idea into a working first release with a first-use test, recovery paths and evidence.",
+   "categories": [
+    "testing"
+   ],
+   "risk": "medium",
+   "flags": [
+    "secrets"
+   ]
+  },
+  {
    "name": "brainstorming",
    "repo": "obra/superpowers",
    "path": "skills/brainstorming",
    "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
-   "stars": 345318,
-   "gain7d": 3252,
+   "stars": 345783,
+   "gain7d": 3181,
    "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
    "categories": [
     "business"
@@ -321,8 +369,8 @@
    "repo": "obra/superpowers",
    "path": "skills/dispatching-parallel-agents",
    "url": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents",
-   "stars": 345318,
-   "gain7d": 3252,
+   "stars": 345783,
+   "gain7d": 3181,
    "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
    "categories": [
     "ai"
@@ -335,8 +383,8 @@
    "repo": "obra/superpowers",
    "path": "skills/executing-plans",
    "url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans",
-   "stars": 345318,
-   "gain7d": 3252,
+   "stars": 345783,
+   "gain7d": 3181,
    "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
    "categories": [
     "ai"
@@ -345,186 +393,12 @@
    "flags": []
   },
   {
-   "name": "100x-adhd",
-   "repo": "DeadInternetStudios/100x-engineer-skill",
-   "path": "plugins/100x/skills/100x-adhd",
-   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/plugins/100x/skills/100x-adhd",
-   "stars": 11624,
-   "gain7d": 2707,
-   "description": "Use for /100x-adhd, or when the owner wants short back and forth: 'adhd mode', 'go back and forth with me', 'ask me questions', 'talk it through'. Small turns: at most three points, one question, then wait. It answers questions about the project and shapes a loose idea into a brief, one question at…",
-   "categories": [
-    "ai"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "100x-bakeoff",
-   "repo": "DeadInternetStudios/100x-engineer-skill",
-   "path": "plugins/100x/skills/100x-bakeoff",
-   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/plugins/100x/skills/100x-bakeoff",
-   "stars": 11624,
-   "gain7d": 2707,
-   "description": "Use for /100x-bakeoff, or when the owner asks whether 100x makes better prototypes than the same agent without it: 'does 100x help', 'run the bake-off', 'compare with and without the skill'. Runs a blind skill-off against skill-on comparison from the protocol and answers with one honest paragraph…",
-   "categories": [
-    "testing"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "100x-continue",
-   "repo": "DeadInternetStudios/100x-engineer-skill",
-   "path": "plugins/100x/skills/100x-continue",
-   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/plugins/100x/skills/100x-continue",
-   "stars": 11624,
-   "gain7d": 2707,
-   "description": "Use for /100x-continue, or when a 100x run stopped and the owner says to pick it up: 'continue the run', 'resume the 100x run'. A watchdog message asks for the same. Resumes the unfinished run in this folder from its last true state.",
-   "categories": [
-    "ai"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "abhibus",
-   "repo": "lusor-ai/lusor",
-   "path": "skills-unverified/abhibus",
-   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/abhibus",
-   "stars": 2988,
-   "gain7d": 2615,
-   "description": "Search and compare intercity buses in the AbhiBus Android app, and read operators, bus types, departure and arrival times, duration, fares, ratings, seats left and seat layouts for a route and date. Use for questions like which buses run between two Indian cities on a date, which is cheapest or…",
-   "categories": [
-    "devops"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "android-files",
-   "repo": "lusor-ai/lusor",
-   "path": "skills-unverified/android-files",
-   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/android-files",
-   "stars": 2988,
-   "gain7d": 2615,
-   "description": "Find, open or create a folder in Downloads or an existing subfolder with Android Files (DocumentsUI). Check the exact path before retrying a request.",
-   "categories": [
-    "devops"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "antennapod",
-   "repo": "lusor-ai/lusor",
-   "path": "skills-unverified/antennapod",
-   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/antennapod",
-   "stars": 2988,
-   "gain7d": 2615,
-   "description": "Find podcasts and read episode details in the AntennaPod Android app without an account, and stream, queue or subscribe when asked. Use when the task involves looking up a podcast, its latest episodes, show notes or durations, or controlling AntennaPod playback, queue and subscriptions.",
-   "categories": [
-    "media"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "algorithmic-art",
-   "repo": "anthropics/skills",
-   "path": "skills/algorithmic-art",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
-   "stars": 213332,
-   "gain7d": 2608,
-   "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to…",
-   "categories": [
-    "media"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts"
-   ]
-  },
-  {
-   "name": "brand-guidelines",
-   "repo": "anthropics/skills",
-   "path": "skills/brand-guidelines",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
-   "stars": 213332,
-   "gain7d": 2608,
-   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
-   "categories": [
-    "frontend"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "canvas-design",
-   "repo": "anthropics/skills",
-   "path": "skills/canvas-design",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
-   "stars": 213332,
-   "gain7d": 2608,
-   "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
-   "categories": [
-    "docs"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "taste-copywriting",
-   "repo": "Leonxlnx/taste-skill",
-   "path": "skills/taste-copywriting",
-   "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-copywriting",
-   "stars": 134818,
-   "gain7d": 2574,
-   "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
-   "categories": [
-    "frontend"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "design-taste-frontend",
-   "repo": "Leonxlnx/taste-skill",
-   "path": "skills/taste-skill",
-   "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill",
-   "stars": 134818,
-   "gain7d": 2574,
-   "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
-   "categories": [
-    "frontend"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts"
-   ]
-  },
-  {
-   "name": "taste-brand-mark",
-   "repo": "Leonxlnx/taste-skill",
-   "path": "skills/taste-skill/subskills/brand-mark",
-   "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill/subskills/brand-mark",
-   "stars": 134818,
-   "gain7d": 2574,
-   "description": "Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.",
-   "categories": [
-    "frontend"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts"
-   ]
-  },
-  {
    "name": "linkedin-marketing",
    "repo": "sergebulaev/linkedin-skills",
    "path": ".codex-marketplace/linkedin-skills",
    "url": "https://github.com/sergebulaev/linkedin-skills/tree/main/.codex-marketplace/linkedin-skills",
-   "stars": 9287,
-   "gain7d": 2561,
+   "stars": 9505,
+   "gain7d": 2760,
    "description": "Plan, draft, audit, and publish LinkedIn posts and comments. Use when the user wants to write a viral LinkedIn post, draft a comment or reply on any LinkedIn post URL, audit a draft against 2026 algorithm heuristics, remove AI tells, extract hook formulas from viral posts, or plan a week of…",
    "categories": [
     "marketing"
@@ -539,8 +413,8 @@
    "repo": "sergebulaev/linkedin-skills",
    "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter",
    "url": "https://github.com/sergebulaev/linkedin-skills/tree/main/.codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter",
-   "stars": 9287,
-   "gain7d": 2561,
+   "stars": 9505,
+   "gain7d": 2760,
    "description": "Draft a LinkedIn comment on someone else's post from its URL, or reshare (repost) it to your feed with optional commentary. Use when the user pastes a post URL and asks to comment, engage, be first commenter, or repost with their thoughts. Produces 1-3 variants in the user's voice, picks a…",
    "categories": [
     "marketing"
@@ -553,11 +427,143 @@
    "repo": "sergebulaev/linkedin-skills",
    "path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner",
    "url": "https://github.com/sergebulaev/linkedin-skills/tree/main/.codex-marketplace/linkedin-skills/skills/linkedin-content-planner",
-   "stars": 9287,
-   "gain7d": 2561,
+   "stars": 9505,
+   "gain7d": 2760,
    "description": "Generate a 7-day LinkedIn content plan from a theme, audience, and pillars. Produces per-day post pillar, format, hook type, CTA, posting time, daily comment targets, and a weekly inbound-readiness check. Use when the user wants to plan a week or month of content, not draft a single post (use…",
    "categories": [
     "marketing"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "abhibus",
+   "repo": "lusor-ai/lusor",
+   "path": "skills-unverified/abhibus",
+   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/abhibus",
+   "stars": 3155,
+   "gain7d": 2696,
+   "description": "Search and compare intercity buses in the AbhiBus Android app, and read operators, bus types, departure and arrival times, duration, fares, ratings, seats left and seat layouts for a route and date. Use for questions like which buses run between two Indian cities on a date, which is cheapest or…",
+   "categories": [
+    "devops"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "android-files",
+   "repo": "lusor-ai/lusor",
+   "path": "skills-unverified/android-files",
+   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/android-files",
+   "stars": 3155,
+   "gain7d": 2696,
+   "description": "Find, open or create a folder in Downloads or an existing subfolder with Android Files (DocumentsUI). Check the exact path before retrying a request.",
+   "categories": [
+    "devops"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "antennapod",
+   "repo": "lusor-ai/lusor",
+   "path": "skills-unverified/antennapod",
+   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/antennapod",
+   "stars": 3155,
+   "gain7d": 2696,
+   "description": "Find podcasts and read episode details in the AntennaPod Android app without an account, and stream, queue or subscribe when asked. Use when the task involves looking up a podcast, its latest episodes, show notes or durations, or controlling AntennaPod playback, queue and subscriptions.",
+   "categories": [
+    "media"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "taste-copywriting",
+   "repo": "Leonxlnx/taste-skill",
+   "path": "skills/taste-copywriting",
+   "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-copywriting",
+   "stars": 135216,
+   "gain7d": 2564,
+   "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
+   "categories": [
+    "frontend"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "design-taste-frontend",
+   "repo": "Leonxlnx/taste-skill",
+   "path": "skills/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill",
+   "stars": 135216,
+   "gain7d": 2564,
+   "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
+   "categories": [
+    "frontend"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts"
+   ]
+  },
+  {
+   "name": "taste-brand-mark",
+   "repo": "Leonxlnx/taste-skill",
+   "path": "skills/taste-skill/subskills/brand-mark",
+   "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill/subskills/brand-mark",
+   "stars": 135216,
+   "gain7d": 2564,
+   "description": "Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.",
+   "categories": [
+    "frontend"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts"
+   ]
+  },
+  {
+   "name": "algorithmic-art",
+   "repo": "anthropics/skills",
+   "path": "skills/algorithmic-art",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+   "stars": 213643,
+   "gain7d": 2555,
+   "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to…",
+   "categories": [
+    "media"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts"
+   ]
+  },
+  {
+   "name": "brand-guidelines",
+   "repo": "anthropics/skills",
+   "path": "skills/brand-guidelines",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+   "stars": 213643,
+   "gain7d": 2555,
+   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+   "categories": [
+    "frontend"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "canvas-design",
+   "repo": "anthropics/skills",
+   "path": "skills/canvas-design",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+   "stars": 213643,
+   "gain7d": 2555,
+   "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+   "categories": [
+    "docs"
    ],
    "risk": "low",
    "flags": []
@@ -567,8 +573,8 @@
    "repo": "blader/humanizer",
    "path": "",
    "url": "https://github.com/blader/humanizer",
-   "stars": 85577,
-   "gain7d": 2171,
+   "stars": 85918,
+   "gain7d": 2183,
    "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.",
    "categories": [
     "writing"
@@ -581,8 +587,8 @@
    "repo": "tt-a1i/archify",
    "path": "archify-pr",
    "url": "https://github.com/tt-a1i/archify/tree/main/archify-pr",
-   "stars": 115208,
-   "gain7d": 2056,
+   "stars": 115660,
+   "gain7d": 2133,
    "description": "Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer optional diagrams for material architecture, flow, schema or async-state changes. Build local packs by default. Publish stories or static…",
    "categories": [
     "dev"
@@ -597,8 +603,8 @@
    "repo": "tt-a1i/archify",
    "path": "archify",
    "url": "https://github.com/tt-a1i/archify/tree/main/archify",
-   "stars": 115208,
-   "gain7d": 2056,
+   "stars": 115660,
+   "gain7d": 2133,
    "description": "Use when visualizing requirements, Mermaid or code as architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline or waterfall diagrams. Show a complete behavior on canvas with distinct roles, the key guard or failure and the outcome. Use role sublabels and verified…",
    "categories": [
     "media"
@@ -613,8 +619,8 @@
    "repo": "tt-a1i/archify",
    "path": ".agents/skills/archify-review",
    "url": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review",
-   "stars": 115208,
-   "gain7d": 2056,
+   "stars": 115660,
+   "gain7d": 2133,
    "description": "Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use for issue triage, change reviews, and code quality assessments.",
    "categories": [
     "dev",
@@ -628,8 +634,8 @@
    "repo": "mvanhorn/last30days-skill",
    "path": "skills/last30days",
    "url": "https://github.com/mvanhorn/last30days-skill/tree/main/skills/last30days",
-   "stars": 88597,
-   "gain7d": 1965,
+   "stars": 88913,
+   "gain7d": 1969,
    "description": "Research the last 30 days; doctor diagnoses broken sources.",
    "categories": [
     "research"
@@ -645,8 +651,8 @@
    "repo": "coreyhaines31/marketingskills",
    "path": "skills/ab-testing",
    "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing",
-   "stars": 69260,
-   "gain7d": 1548,
+   "stars": 69555,
+   "gain7d": 1631,
    "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level…",
    "categories": [
     "testing"
@@ -659,8 +665,8 @@
    "repo": "coreyhaines31/marketingskills",
    "path": "skills/ad-creative",
    "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative",
-   "stars": 69260,
-   "gain7d": 1548,
+   "stars": 69555,
+   "gain7d": 1631,
    "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells…",
    "categories": [
     "marketing"
@@ -673,8 +679,8 @@
    "repo": "coreyhaines31/marketingskills",
    "path": "skills/ads",
    "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads",
-   "stars": 69260,
-   "gain7d": 1548,
+   "stars": 69555,
+   "gain7d": 1631,
    "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of…",
    "categories": [
     "marketing"
@@ -683,12 +689,30 @@
    "flags": []
   },
   {
+   "name": "security-audit",
+   "repo": "cloudflare/security-audit-skill",
+   "path": "bench/audit-variants/lean",
+   "url": "https://github.com/cloudflare/security-audit-skill/tree/main/bench/audit-variants/lean",
+   "stars": 91266,
+   "gain7d": 1526,
+   "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a…",
+   "categories": [
+    "security",
+    "dev",
+    "testing"
+   ],
+   "risk": "medium",
+   "flags": [
+    "secrets"
+   ]
+  },
+  {
    "name": "career-ops",
    "repo": "career-ops-hq/career-ops",
    "path": ".agents/skills/career-ops",
    "url": "https://github.com/career-ops-hq/career-ops/tree/main/.agents/skills/career-ops",
-   "stars": 91475,
-   "gain7d": 1482,
+   "stars": 91671,
+   "gain7d": 1492,
    "description": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
    "categories": [
     "docs"
@@ -701,8 +725,8 @@
    "repo": "career-ops-hq/career-ops",
    "path": "plugins/apify",
    "url": "https://github.com/career-ops-hq/career-ops/tree/main/plugins/apify",
-   "stars": 91475,
-   "gain7d": 1482,
+   "stars": 91671,
+   "gain7d": 1492,
    "description": "How to scan a job source through an Apify actor as a keyed provider.",
    "categories": [
     "ai"
@@ -717,8 +741,8 @@
    "repo": "career-ops-hq/career-ops",
    "path": "plugins/gmail",
    "url": "https://github.com/career-ops-hq/career-ops/tree/main/plugins/gmail",
-   "stars": 91475,
-   "gain7d": 1482,
+   "stars": 91671,
+   "gain7d": 1492,
    "description": "How to pull job leads from a Gmail label into the career-ops pipeline.",
    "categories": [
     "productivity"
@@ -729,77 +753,12 @@
    ]
   },
   {
-   "name": "security-audit",
-   "repo": "cloudflare/security-audit-skill",
-   "path": "bench/audit-variants/lean",
-   "url": "https://github.com/cloudflare/security-audit-skill/tree/main/bench/audit-variants/lean",
-   "stars": 90964,
-   "gain7d": 1458,
-   "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a…",
-   "categories": [
-    "security",
-    "dev",
-    "testing"
-   ],
-   "risk": "medium",
-   "flags": [
-    "secrets"
-   ]
-  },
-  {
-   "name": "agent-platform-skill-registry",
-   "repo": "google/skills",
-   "path": "skills/cloud/agent-platform-skill-registry",
-   "url": "https://github.com/google/skills/tree/main/skills/cloud/agent-platform-skill-registry",
-   "stars": 27922,
-   "gain7d": 1413,
-   "description": "Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills. Use this skill to enable agents to register functionality or discover new capabilities.",
-   "categories": [
-    "other"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts",
-    "secrets"
-   ]
-  },
-  {
-   "name": "alloydb-basics",
-   "repo": "google/skills",
-   "path": "skills/cloud/alloydb-basics",
-   "url": "https://github.com/google/skills/tree/main/skills/cloud/alloydb-basics",
-   "stars": 27922,
-   "gain7d": 1413,
-   "description": "Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB Model Context Protocol (MCP) tools for automated database operations. Use when creating, configuring, or administering AlloyDB databases. Do NOT use for general PostgreSQL instances (e.g. Cloud SQL) or…",
-   "categories": [
-    "data"
-   ],
-   "risk": "medium",
-   "flags": [
-    "secrets"
-   ]
-  },
-  {
-   "name": "bigquery-basics",
-   "repo": "google/skills",
-   "path": "skills/cloud/bigquery-basics",
-   "url": "https://github.com/google/skills/tree/main/skills/cloud/bigquery-basics",
-   "stars": 27922,
-   "gain7d": 1413,
-   "description": "Manages datasets, tables, and jobs in BigQuery. Use when you need to interact with BigQuery, run SQL queries, manage BigQuery resources (datasets, tables, views), or perform basic data ingestion and analysis.",
-   "categories": [
-    "data"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
    "name": "karpathy-guidelines",
    "repo": "multica-ai/andrej-karpathy-skills",
    "path": "skills/karpathy-guidelines",
    "url": "https://github.com/multica-ai/andrej-karpathy-skills/tree/main/skills/karpathy-guidelines",
-   "stars": 243787,
-   "gain7d": 1220,
+   "stars": 244029,
+   "gain7d": 1259,
    "description": "Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.",
    "categories": [
     "dev"
@@ -812,8 +771,8 @@
    "repo": "JuliusBrussee/caveman",
    "path": "plugins/caveman/skills/cavecrew",
    "url": "https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/cavecrew",
-   "stars": 129349,
-   "gain7d": 1186,
+   "stars": 129535,
+   "gain7d": 1189,
    "description": "When to delegate to `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit) or `cavecrew-reviewer` (diff review) instead of working inline or using `Explore`. Their output is compressed, so main context lasts longer.",
    "categories": [
     "ai"
@@ -826,8 +785,8 @@
    "repo": "JuliusBrussee/caveman",
    "path": "plugins/caveman/skills/caveman-compress",
    "url": "https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/caveman-compress",
-   "stars": 129349,
-   "gain7d": 1186,
+   "stars": 129535,
+   "gain7d": 1189,
    "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provider. Trigger: /caveman-compress.",
    "categories": [
     "productivity"
@@ -843,8 +802,8 @@
    "repo": "JuliusBrussee/caveman",
    "path": "plugins/caveman/skills/caveman-stats",
    "url": "https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/caveman-stats",
-   "stars": 129349,
-   "gain7d": 1186,
+   "stars": 129535,
+   "gain7d": 1189,
    "description": "Show recorded output and cache-read token usage and mode attribution for the current Claude Code session, or locate the host's native usage report. Trigger: /caveman-stats.",
    "categories": [
     "ai"
@@ -857,8 +816,8 @@
    "repo": "cathrynlavery/diagram-design",
    "path": "skills/diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design",
-   "stars": 84638,
-   "gain7d": 1137,
+   "stars": 84795,
+   "gain7d": 1084,
    "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric…",
    "categories": [
     "data"
@@ -869,12 +828,59 @@
    ]
   },
   {
+   "name": "agent-platform-skill-registry",
+   "repo": "google/skills",
+   "path": "skills/cloud/agent-platform-skill-registry",
+   "url": "https://github.com/google/skills/tree/main/skills/cloud/agent-platform-skill-registry",
+   "stars": 27972,
+   "gain7d": 1034,
+   "description": "Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills. Use this skill to enable agents to register functionality or discover new capabilities.",
+   "categories": [
+    "other"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts",
+    "secrets"
+   ]
+  },
+  {
+   "name": "alloydb-basics",
+   "repo": "google/skills",
+   "path": "skills/cloud/alloydb-basics",
+   "url": "https://github.com/google/skills/tree/main/skills/cloud/alloydb-basics",
+   "stars": 27972,
+   "gain7d": 1034,
+   "description": "Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB Model Context Protocol (MCP) tools for automated database operations. Use when creating, configuring, or administering AlloyDB databases. Do NOT use for general PostgreSQL instances (e.g. Cloud SQL) or…",
+   "categories": [
+    "data"
+   ],
+   "risk": "medium",
+   "flags": [
+    "secrets"
+   ]
+  },
+  {
+   "name": "bigquery-basics",
+   "repo": "google/skills",
+   "path": "skills/cloud/bigquery-basics",
+   "url": "https://github.com/google/skills/tree/main/skills/cloud/bigquery-basics",
+   "stars": 27972,
+   "gain7d": 1034,
+   "description": "Manages datasets, tables, and jobs in BigQuery. Use when you need to interact with BigQuery, run SQL queries, manage BigQuery resources (datasets, tables, views), or perform basic data ingestion and analysis.",
+   "categories": [
+    "data"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
    "name": "gstack",
    "repo": "garrytan/gstack",
    "path": "",
    "url": "https://github.com/garrytan/gstack",
-   "stars": 146320,
-   "gain7d": 973,
+   "stars": 146478,
+   "gain7d": 996,
    "description": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
    "categories": [
     "frontend"
@@ -889,8 +895,8 @@
    "repo": "garrytan/gstack",
    "path": "autoplan",
    "url": "https://github.com/garrytan/gstack/tree/main/autoplan",
-   "stars": 146320,
-   "gain7d": 973,
+   "stars": 146478,
+   "gain7d": 996,
    "description": "One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)",
    "categories": [
     "dev"
@@ -903,8 +909,8 @@
    "repo": "garrytan/gstack",
    "path": "benchmark-models",
    "url": "https://github.com/garrytan/gstack/tree/main/benchmark-models",
-   "stars": 146320,
-   "gain7d": 973,
+   "stars": 146478,
+   "gain7d": 996,
    "description": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
    "categories": [
     "dev"
@@ -919,8 +925,8 @@
    "repo": "wondelai/skills",
    "path": "37signals-way",
    "url": "https://github.com/wondelai/skills/tree/main/37signals-way",
-   "stars": 4572,
-   "gain7d": 855,
+   "stars": 4719,
+   "gain7d": 958,
    "description": "Load before you scope a project to a fixed deadline, cut or refuse a feature, replace sprints, or review a small team's plan or backlog, even when the user supplies all the facts. Use for \"projects keep overrunning\" or \"scope keeps growing\". To test demand, see lean-startup.",
    "categories": [
     "testing"
@@ -935,8 +941,8 @@
    "repo": "wondelai/skills",
    "path": "architecture-optimization",
    "url": "https://github.com/wondelai/skills/tree/main/architecture-optimization",
-   "stars": 4572,
-   "gain7d": 855,
+   "stars": 4719,
+   "gain7d": 958,
    "description": "Load before you speed up a slow API or query, untangle a working app's code, or review a fix for heavy load, even when the user supplies all the facts. Use for \"the site falls over at peak load\" or \"pages time out as data grows\". Code nobody dares change: remove-technical-debt.",
    "categories": [
     "frontend"
@@ -949,8 +955,8 @@
    "repo": "wondelai/skills",
    "path": "blue-ocean-strategy",
    "url": "https://github.com/wondelai/skills/tree/main/blue-ocean-strategy",
-   "stars": 4572,
-   "gain7d": 855,
+   "stars": 4719,
+   "gain7d": 958,
    "description": "Load before you escape a price war, find untapped buyers, cut or add parts of an offer, or judge a new-market plan, even when the user supplies all the facts. Use for \"our market is too crowded\" or \"everyone offers the same thing\". To position an existing product: obviously-awesome.",
    "categories": [
     "frontend"
@@ -963,8 +969,8 @@
    "repo": "KnowifyLab/Understand-Anything",
    "path": "understand-anything-plugin/skills/understand-chat",
    "url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-chat",
-   "stars": 98182,
-   "gain7d": 839,
+   "stars": 98320,
+   "gain7d": 884,
    "description": "Use when you need to ask questions about a codebase or understand code using a knowledge graph",
    "categories": [
     "dev"
@@ -979,8 +985,8 @@
    "repo": "KnowifyLab/Understand-Anything",
    "path": "understand-anything-plugin/skills/understand-dashboard",
    "url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-dashboard",
-   "stars": 98182,
-   "gain7d": 839,
+   "stars": 98320,
+   "gain7d": 884,
    "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
    "categories": [
     "data"
@@ -995,8 +1001,8 @@
    "repo": "KnowifyLab/Understand-Anything",
    "path": "understand-anything-plugin/skills/understand-diff",
    "url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-diff",
-   "stars": 98182,
-   "gain7d": 839,
+   "stars": 98320,
+   "gain7d": 884,
    "description": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
    "categories": [
     "dev"
@@ -1009,8 +1015,8 @@
    "repo": "NVIDIA/SkillSpector",
    "path": "skills/skill-inspector",
    "url": "https://github.com/NVIDIA/SkillSpector/tree/main/skills/skill-inspector",
-   "stars": 31093,
-   "gain7d": 794,
+   "stars": 31209,
+   "gain7d": 812,
    "description": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
    "categories": [
     "ai"
@@ -1025,8 +1031,8 @@
    "repo": "zhouxiaoka/autoclip",
    "path": "skills/autoclip",
    "url": "https://github.com/zhouxiaoka/autoclip/tree/main/skills/autoclip",
-   "stars": 25608,
-   "gain7d": 782,
+   "stars": 25695,
+   "gain7d": 802,
    "description": "用 AutoClip 把一条 YouTube / B 站链接，或本地长视频（讲座、访谈、播客、课程），做成各平台成片、封面、发布文案和 ZIP 发布包。 当用户要「出片」「做封面」「写发布文案」「打包发布」「从这个链接做短视频」时使用。 只要原始高光切片、合集，或把旧切片发到 Upload-Post 时不要用这份说明，改读 references/legacy.md。",
    "categories": [
     "ai",
@@ -1043,8 +1049,8 @@
    "repo": "zhouxiaoka/autoclip",
    "path": "skills/product-board",
    "url": "https://github.com/zhouxiaoka/autoclip/tree/main/skills/product-board",
-   "stars": 25608,
-   "gain7d": 782,
+   "stars": 25695,
+   "gain7d": 802,
    "description": "维护 AutoClip 的公开社区看板。当用户要看社区反馈、整理功能呼声、把一条讨论放进路线图、 或问 GitHub Discussions、Projects、Quackback、Featurebase 该怎么接时使用。 想法留在 Discussions，只有人确认后才开 Issue。",
    "categories": [
     "dev"
@@ -1057,8 +1063,8 @@
    "repo": "zhouxiaoka/autoclip",
    "path": "skills/template-cloner",
    "url": "https://github.com/zhouxiaoka/autoclip/tree/main/skills/template-cloner",
-   "stars": 25608,
-   "gain7d": 782,
+   "stars": 25695,
+   "gain7d": 802,
    "description": "将一条爆款切片参考视频（.mp4/.mov）、几张小红书/抖音截图，或风格需求描述， 逆向拆解并克隆成符合 AutoClip TemplateSpec v2 契约的动态成片模板包， 完成安全与契约校验、一键热安装到本机 AutoClip，或打包发布到 GitHub Releases catalog.json。 当用户说「克隆这个视频样式」「扒一下这条切片模板」「做一个类似小红书/访谈风格的成片模板」时使用。",
    "categories": [
     "dev"
@@ -1071,8 +1077,8 @@
    "repo": "K-Dense-AI/scientific-agent-skills",
    "path": "skills/13c-metabolic-flux",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/13c-metabolic-flux",
-   "stars": 62107,
-   "gain7d": 780,
+   "stars": 62210,
+   "gain7d": 745,
    "description": "Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulation, constrained multistart fitting, and flux-profile diagnostics. Use for 13C-MFA, carbon tracing, mass isotopomer distributions (MDVs/MIDs), positional…",
    "categories": [
     "research"
@@ -1088,8 +1094,8 @@
    "repo": "K-Dense-AI/scientific-agent-skills",
    "path": "skills/adaptyv",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/adaptyv",
-   "stars": 62107,
-   "gain7d": 780,
+   "stars": 62210,
+   "gain7d": 745,
    "description": "Uses the Adaptyv Bio Foundry API and Python SDK to design protein characterization experiments, estimate costs, submit sequences, monitor laboratory progress, and retrieve results. Applies to Adaptyv Foundry, its target catalog, binding screening and affinity assays, thermostability, expression…",
    "categories": [
     "dev"
@@ -1105,25 +1111,11 @@
    "repo": "K-Dense-AI/scientific-agent-skills",
    "path": "skills/aeon",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/aeon",
-   "stars": 62107,
-   "gain7d": 780,
+   "stars": 62210,
+   "gain7d": 745,
    "description": "This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working with temporal data, sequential patterns, or time-indexed observations requiring specialized…",
    "categories": [
     "education"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "agent-figure-gallery",
-   "repo": "Dsadd4/AgentFigureGallery",
-   "path": "skills/agent-figure-gallery",
-   "url": "https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery",
-   "stars": 774,
-   "gain7d": 714,
-   "description": "Self-evolving visual taste memory and scientific figure reference gallery for coding agents. Query visual references, learn from human likes/rejects and reason tags, read the personal LIVING_STYLE_GUIDE.md, export reference bundles, and close the loop after plotting so figure aesthetics…",
-   "categories": [
-    "dev"
    ],
    "risk": "low",
    "flags": []
@@ -1133,8 +1125,8 @@
    "repo": "thedotmack/claude-mem",
    "path": ".claude/skills/claude-mem-core",
    "url": "https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/claude-mem-core",
-   "stars": 124492,
-   "gain7d": 704,
+   "stars": 124615,
+   "gain7d": 711,
    "description": "How the claude-mem core works, for agents developing in this repo. Use when changing capture, the observer, storage, search, context injection, the viewer/My Work, integrations, install, cloud sync, TeamBrain, or skills, or when explaining how claude-mem works from source. Read AGENTS.md in the…",
    "categories": [
     "ai"
@@ -1147,8 +1139,8 @@
    "repo": "thedotmack/claude-mem",
    "path": ".claude/skills/community-sweep",
    "url": "https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep",
-   "stars": 124492,
-   "gain7d": 704,
+   "stars": 124615,
+   "gain7d": 711,
    "description": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the owner marked experimental) and community issue, triages each against the owner's merge philosophy and the cmem.ai…",
    "categories": [
     "business"
@@ -1164,8 +1156,8 @@
    "repo": "thedotmack/claude-mem",
    "path": "claude-mem-cursor/skills/2026",
    "url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/2026",
-   "stars": 124492,
-   "gain7d": 704,
+   "stars": 124615,
+   "gain7d": 711,
    "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
    "categories": [
     "ai"
@@ -1178,8 +1170,8 @@
    "repo": "AgriciDaniel/claude-seo",
    "path": "extensions/banana/skills/seo-image-gen",
    "url": "https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/banana/skills/seo-image-gen",
-   "stars": 37211,
-   "gain7d": 669,
+   "stars": 37301,
+   "gain7d": 645,
    "description": "AI image generation for SEO assets: OG/social preview images, blog hero images, schema images, product photography, infographics. Powered by Gemini via nanobanana-mcp. Requires banana extension installed. Use when the user wants an SEO asset and says \"OG image\", \"social preview\", \"hero image\"…",
    "categories": [
     "media"
@@ -1194,8 +1186,8 @@
    "repo": "AgriciDaniel/claude-seo",
    "path": "extensions/bing-webmaster/skills/seo-bing",
    "url": "https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/bing-webmaster/skills/seo-bing",
-   "stars": 37211,
-   "gain7d": 669,
+   "stars": 37301,
+   "gain7d": 645,
    "description": "Bing Webmaster Tools + IndexNow extension. Microsoft Copilot citations are fed by the Bing index; this skill makes Bing visibility, link data, and IndexNow URL submission first-class.",
    "categories": [
     "marketing"
@@ -1210,8 +1202,8 @@
    "repo": "AgriciDaniel/claude-seo",
    "path": "extensions/dataforseo/skills/seo-dataforseo",
    "url": "https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/dataforseo/skills/seo-dataforseo",
-   "stars": 37211,
-   "gain7d": 669,
+   "stars": 37301,
+   "gain7d": 645,
    "description": "Live SEO data via DataForSEO MCP server: SERP analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competitor and content analysis, business listings, AI visibility (LLM mention tracking), and domain analytics. Requires DataForSEO extension…",
    "categories": [
     "ai"
@@ -1226,8 +1218,8 @@
    "repo": "tw93/Mole",
    "path": "skills/mole",
    "url": "https://github.com/tw93/Mole/tree/main/skills/mole",
-   "stars": 79378,
-   "gain7d": 596,
+   "stars": 79475,
+   "gain7d": 613,
    "description": "Drive the Mole CLI (`mo`) on macOS, Windows or Linux: find what uses disk space, preview and run cleanup, uninstall apps, and read system health and cleanup history. Use before running any `mo` command. Not for editing Mole source code.",
    "categories": [
     "dev"
@@ -1243,8 +1235,8 @@
    "repo": "tw93/Mole",
    "path": ".claude/skills/release-flow",
    "url": "https://github.com/tw93/Mole/tree/main/.claude/skills/release-flow",
-   "stars": 79378,
-   "gain7d": 596,
+   "stars": 79475,
+   "gain7d": 613,
    "description": "Mole CLI release runbook for distribution channels, pre-flight checks, capital-V tags, artifacts, and curated-note handoff. Use when assessing or executing a Mole release. Not for release-note copy alone or ordinary code review.",
    "categories": [
     "dev"
@@ -1259,11 +1251,42 @@
    "repo": "tw93/Mole",
    "path": ".claude/skills/release-notes",
    "url": "https://github.com/tw93/Mole/tree/main/.claude/skills/release-notes",
-   "stars": 79378,
-   "gain7d": 596,
+   "stars": 79475,
+   "gain7d": 613,
    "description": "Publish curated release notes for an existing Mole `V<version>` tag, including bilingual format, `gh release edit`, contributor thanks, and reactions. Use only when explicitly asked to edit or publish Mole release notes. Not for release readiness, tagging, or code review.",
    "categories": [
     "productivity"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts",
+    "secrets"
+   ]
+  },
+  {
+   "name": "agent-figure-gallery",
+   "repo": "Dsadd4/AgentFigureGallery",
+   "path": "skills/agent-figure-gallery",
+   "url": "https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery",
+   "stars": 832,
+   "gain7d": 560,
+   "description": "Self-evolving visual taste memory and scientific figure reference gallery for coding agents. Query visual references, learn from human likes/rejects and reason tags, read the personal LIVING_STYLE_GUIDE.md, export reference bundles, and close the loop after plotting so figure aesthetics…",
+   "categories": [
+    "dev"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "stringers",
+   "repo": "komako-workshop/stringers",
+   "path": "skills/stringers",
+   "url": "https://github.com/komako-workshop/stringers/tree/main/skills/stringers",
+   "stars": 2617,
+   "gain7d": 544,
+   "description": "Use whenever the user asks ANY question about building, validating, pricing, growing, designing, or shipping an indie mobile app — niches, competitor revenue, paywalls/onboarding, net margin, ASO/ads, TikTok promo videos, store screenshots, App Review rejections, designing or redesigning app…",
+   "categories": [
+    "marketing"
    ],
    "risk": "medium",
    "flags": [
@@ -1276,8 +1299,8 @@
    "repo": "everyinfra/seo-skills",
    "path": "skills/seo-suite",
    "url": "https://github.com/everyinfra/seo-skills/tree/main/skills/seo-suite",
-   "stars": 2523,
-   "gain7d": 562,
+   "stars": 2585,
+   "gain7d": 488,
    "description": "统一的 SEO / GEO 工作台(在网站仓库里改页面 title、meta 描述、robots.txt、canonical、重定向、sitemap 这类搜索引擎看得到的东西时也要先读它:改动要上分支、开草稿 PR):关键词研究、搜索意图与 SERP 分析、内容缺口、竞品与替代方案页规划、内容与标题描述优化、AI 搜索可见度(GEO)、技术审计(检查抓取、收录、跳转、死链、站内链接)、Schema、内链与架构、实体信号、Programmatic SEO、Core Web Vitals、归因埋点、排名监控、外链分析、报告。先统一 intake,再按…",
    "categories": [
     "marketing"
@@ -1289,29 +1312,12 @@
    ]
   },
   {
-   "name": "stringers",
-   "repo": "komako-workshop/stringers",
-   "path": "skills/stringers",
-   "url": "https://github.com/komako-workshop/stringers/tree/main/skills/stringers",
-   "stars": 2533,
-   "gain7d": 526,
-   "description": "Use whenever the user asks ANY question about building, validating, pricing, growing, designing, or shipping an indie mobile app — niches, competitor revenue, paywalls/onboarding, net margin, ASO/ads, TikTok promo videos, store screenshots, App Review rejections, designing or redesigning app…",
-   "categories": [
-    "marketing"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts",
-    "secrets"
-   ]
-  },
-  {
    "name": "access",
    "repo": "anthropics/claude-plugins-official",
    "path": "external_plugins/discord/skills/access",
    "url": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/access",
-   "stars": 50886,
-   "gain7d": 489,
+   "stars": 50943,
+   "gain7d": 479,
    "description": "Manage Discord channel access — approve pairings, edit allowlists, set DM/group policy. Use when the user asks to pair, approve someone, check who's allowed, or change policy for the Discord channel.",
    "categories": [
     "ai"
@@ -1324,8 +1330,8 @@
    "repo": "anthropics/claude-plugins-official",
    "path": "external_plugins/discord/skills/configure",
    "url": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/configure",
-   "stars": 50886,
-   "gain7d": 489,
+   "stars": 50943,
+   "gain7d": 479,
    "description": "Set up the Discord channel — save the bot token and review access policy. Use when the user pastes a Discord bot token, asks to configure Discord, asks \"how do I set this up\" or \"who can reach me,\" or wants to check channel status.",
    "categories": [
     "ai"
@@ -1340,11 +1346,39 @@
    "repo": "anthropics/claude-plugins-official",
    "path": "external_plugins/imessage/skills/access",
    "url": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/imessage/skills/access",
-   "stars": 50886,
-   "gain7d": 489,
+   "stars": 50943,
+   "gain7d": 479,
    "description": "Manage iMessage channel access — approve pairings, edit allowlists, set DM/group policy. Use when the user asks to pair, approve someone, check who's allowed, or change policy for the iMessage channel.",
    "categories": [
     "ai"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "magic-ui",
+   "repo": "magicuidesign/magicui",
+   "path": "skills/magic-ui",
+   "url": "https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui",
+   "stars": 24906,
+   "gain7d": 467,
+   "description": "Use this skill when users want to add, customize, or troubleshoot Magic UI components in React/Next.js projects. It covers component selection, shadcn registry installation (`@magicui/*`), integration patterns, and practical quality checks for accessibility and maintainability.",
+   "categories": [
+    "frontend"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "registry-component",
+   "repo": "magicuidesign/magicui",
+   "path": ".agents/skills/registry-component",
+   "url": "https://github.com/magicuidesign/magicui/tree/main/.agents/skills/registry-component",
+   "stars": 24906,
+   "gain7d": 467,
+   "description": "Add or change a Magic UI registry component in this repo, from scaffold to browser check. Use when you edit apps/www/registry/magicui, apps/www/registry/example, registry-ui.ts, registry-examples.ts or a page in content/docs/components.",
+   "categories": [
+    "frontend"
    ],
    "risk": "low",
    "flags": []
@@ -1354,8 +1388,8 @@
    "repo": "ScrapeCreators/social-media-research-skills",
    "path": "skills/ad-library-teardown",
    "url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/ad-library-teardown",
-   "stars": 10342,
-   "gain7d": 394,
+   "stars": 10414,
+   "gain7d": 406,
    "description": "Use when the user wants to analyze active ads from Meta/Facebook, Google, or LinkedIn ad libraries; tear down a competitor's messaging; extract hooks, offers, CTAs, video transcripts, landing page claims, and test ideas from public ads.",
    "categories": [
     "marketing"
@@ -1368,8 +1402,8 @@
    "repo": "ScrapeCreators/social-media-research-skills",
    "path": "skills/audience-research",
    "url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/audience-research",
-   "stars": 10342,
-   "gain7d": 394,
+   "stars": 10414,
+   "gain7d": 406,
    "description": "Use when the user wants to evaluate a creator, influencer, or brand audience using public profile signals, TikTok audience demographics, follower/following data, comments, geography, language, and content fit. Helps judge sponsorship and market fit.",
    "categories": [
     "research"
@@ -1382,8 +1416,8 @@
    "repo": "ScrapeCreators/social-media-research-skills",
    "path": "skills/comment-mining",
    "url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/comment-mining",
-   "stars": 10342,
-   "gain7d": 394,
+   "stars": 10414,
+   "gain7d": 406,
    "description": "Use when the user wants to mine comments and replies for audience reactions, customer language, questions, objections, complaints, product ideas, buying intent, sentiment, or voice-of-customer insights from public social posts and videos.",
    "categories": [
     "media"
@@ -1396,7 +1430,7 @@
    "repo": "ComposioHQ/awesome-claude-skills",
    "path": "content-research-writer",
    "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer",
-   "stars": 82441,
+   "stars": 82493,
    "gain7d": 382,
    "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership.",
    "categories": [
@@ -1411,7 +1445,7 @@
    "repo": "ComposioHQ/awesome-claude-skills",
    "path": "file-organizer",
    "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer",
-   "stars": 82441,
+   "stars": 82493,
    "gain7d": 382,
    "description": "Intelligently organizes your files and folders across your computer by understanding context, finding duplicates, suggesting better structures, and automating cleanup tasks. Reduces cognitive load and keeps your digital workspace tidy without manual effort.",
    "categories": [
@@ -1425,7 +1459,7 @@
    "repo": "ComposioHQ/awesome-claude-skills",
    "path": "image-enhancer",
    "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer",
-   "stars": 82441,
+   "stars": 82493,
    "gain7d": 382,
    "description": "Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for preparing images for presentations, documentation, or social media posts.",
    "categories": [
@@ -1439,8 +1473,8 @@
    "repo": "anthropics/claude-cookbooks",
    "path": "skills/custom_skills/analyzing-financial-statements",
    "url": "https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills/analyzing-financial-statements",
-   "stars": 56984,
-   "gain7d": 365,
+   "stars": 57027,
+   "gain7d": 375,
    "description": "This skill calculates key financial ratios and metrics from financial statement data for investment analysis",
    "categories": [
     "business"
@@ -1455,8 +1489,8 @@
    "repo": "anthropics/claude-cookbooks",
    "path": "skills/custom_skills/applying-brand-guidelines",
    "url": "https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills/applying-brand-guidelines",
-   "stars": 56984,
-   "gain7d": 365,
+   "stars": 57027,
+   "gain7d": 375,
    "description": "This skill applies consistent corporate branding and styling to all generated documents including colors, fonts, layouts, and messaging",
    "categories": [
     "frontend"
@@ -1471,8 +1505,8 @@
    "repo": "anthropics/claude-cookbooks",
    "path": "skills/custom_skills/creating-financial-models",
    "url": "https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills/creating-financial-models",
-   "stars": 56984,
-   "gain7d": 365,
+   "stars": 57027,
+   "gain7d": 375,
    "description": "This skill provides an advanced financial modeling suite with DCF analysis, sensitivity testing, Monte Carlo simulations, and scenario planning for investment decisions",
    "categories": [
     "business"
@@ -1480,40 +1514,6 @@
    "risk": "medium",
    "flags": [
     "scripts"
-   ]
-  },
-  {
-   "name": "abusing-dpapi-for-credential-access",
-   "repo": "mukul975/Anthropic-Cybersecurity-Skills",
-   "path": "skills/abusing-dpapi-for-credential-access",
-   "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/abusing-dpapi-for-credential-access",
-   "stars": 38334,
-   "gain7d": 363,
-   "description": "Extract and decrypt Windows DPAPI-protected secrets (Credential Manager, browser logins/cookies, Wi-Fi credentials, KeePass keys) online or offline using SharpDPAPI, SharpChrome, Mimikatz, or Impacket's dpapi.py, including domain-wide decryption via the DPAPI backup key. Use during authorized…",
-   "categories": [
-    "security"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts",
-    "secrets"
-   ]
-  },
-  {
-   "name": "abusing-shadow-credentials-for-privesc",
-   "repo": "mukul975/Anthropic-Cybersecurity-Skills",
-   "path": "skills/abusing-shadow-credentials-for-privesc",
-   "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/abusing-shadow-credentials-for-privesc",
-   "stars": 38334,
-   "gain7d": 363,
-   "description": "Take over Active Directory accounts by writing attacker-controlled public keys to msDS-KeyCredentialLink (Shadow Credentials) with pyWhisker, Whisker, or Certipy, then authenticate via PKINIT to recover the target's NT hash without a password reset. Use when BloodHound shows…",
-   "categories": [
-    "writing"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts",
-    "secrets"
    ]
   }
  ],
@@ -1523,8 +1523,8 @@
    "repo": "morluto/rea",
    "path": ".agents/skills/reverse-engineer-anything",
    "url": "https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything",
-   "stars": 514913,
-   "gain7d": 7634,
+   "stars": 516432,
+   "gain7d": 8066,
    "description": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or…",
    "categories": [
     "dev"
@@ -1539,8 +1539,8 @@
    "repo": "morluto/rea",
    "path": ".agents/skills/rea-analysis-optimization",
    "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-analysis-optimization",
-   "stars": 514913,
-   "gain7d": 7634,
+   "stars": 516432,
+   "gain7d": 8066,
    "description": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and Evidence. Use for analysis bottlenecks and cache or query design; CI/test-suite optimization belongs to rea-ci-tests-audit.",
    "categories": [
     "testing"
@@ -1553,8 +1553,8 @@
    "repo": "morluto/rea",
    "path": ".agents/skills/rea-artifact-format",
    "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-artifact-format",
-   "stars": 514913,
-   "gain7d": 7634,
+   "stars": 516432,
+   "gain7d": 8066,
    "description": "Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.",
    "categories": [
     "media"
@@ -1567,8 +1567,8 @@
    "repo": "mattpocock/skills",
    "path": "skills/engineering/ask-matt",
    "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/ask-matt",
-   "stars": 360005,
-   "gain7d": 4978,
+   "stars": 361589,
+   "gain7d": 5781,
    "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
    "categories": [
     "other"
@@ -1583,8 +1583,8 @@
    "repo": "mattpocock/skills",
    "path": "skills/engineering/code-review",
    "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review",
-   "stars": 360005,
-   "gain7d": 4978,
+   "stars": 361589,
+   "gain7d": 5781,
    "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them…",
    "categories": [
     "dev"
@@ -1597,8 +1597,8 @@
    "repo": "mattpocock/skills",
    "path": "skills/engineering/codebase-design",
    "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design",
-   "stars": 360005,
-   "gain7d": 4978,
+   "stars": 361589,
+   "gain7d": 5781,
    "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
    "categories": [
     "frontend"
@@ -1611,8 +1611,8 @@
    "repo": "obra/superpowers",
    "path": "skills/brainstorming",
    "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
-   "stars": 345318,
-   "gain7d": 3252,
+   "stars": 345783,
+   "gain7d": 3181,
    "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
    "categories": [
     "business"
@@ -1627,8 +1627,8 @@
    "repo": "obra/superpowers",
    "path": "skills/dispatching-parallel-agents",
    "url": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents",
-   "stars": 345318,
-   "gain7d": 3252,
+   "stars": 345783,
+   "gain7d": 3181,
    "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
    "categories": [
     "ai"
@@ -1641,8 +1641,8 @@
    "repo": "obra/superpowers",
    "path": "skills/executing-plans",
    "url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans",
-   "stars": 345318,
-   "gain7d": 3252,
+   "stars": 345783,
+   "gain7d": 3181,
    "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
    "categories": [
     "ai"
@@ -1655,8 +1655,8 @@
    "repo": "affaan-m/ECC",
    "path": ".agents/skills/agent-introspection-debugging",
    "url": "https://github.com/affaan-m/ECC/tree/main/.agents/skills/agent-introspection-debugging",
-   "stars": 331384,
-   "gain7d": 4832,
+   "stars": 331942,
+   "gain7d": 4812,
    "description": "Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports. Use when an agent run fails and you need a reproducible diagnosis instead of a retry.",
    "categories": [
     "dev"
@@ -1669,8 +1669,8 @@
    "repo": "affaan-m/ECC",
    "path": ".agents/skills/agent-sort",
    "url": "https://github.com/affaan-m/ECC/tree/main/.agents/skills/agent-sort",
-   "stars": 331384,
-   "gain7d": 4832,
+   "stars": 331942,
+   "gain7d": 4812,
    "description": "Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras into DAILY vs LIBRARY buckets using parallel repo-aware review passes. Use when ECC should be trimmed to what a project actually needs instead of loading the full bundle.",
    "categories": [
     "ai"
@@ -1683,8 +1683,8 @@
    "repo": "affaan-m/ECC",
    "path": ".agents/skills/api-design",
    "url": "https://github.com/affaan-m/ECC/tree/main/.agents/skills/api-design",
-   "stars": 331384,
-   "gain7d": 4832,
+   "stars": 331942,
+   "gain7d": 4812,
    "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when designing or reviewing REST endpoints, resource names, status codes, pagination, or versioning.",
    "categories": [
     "frontend"
@@ -1699,8 +1699,8 @@
    "repo": "multica-ai/andrej-karpathy-skills",
    "path": "skills/karpathy-guidelines",
    "url": "https://github.com/multica-ai/andrej-karpathy-skills/tree/main/skills/karpathy-guidelines",
-   "stars": 243787,
-   "gain7d": 1220,
+   "stars": 244029,
+   "gain7d": 1259,
    "description": "Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.",
    "categories": [
     "dev"
@@ -1713,8 +1713,8 @@
    "repo": "DietrichGebert/ponytail",
    "path": ".openclaw/skills/ponytail-audit",
    "url": "https://github.com/DietrichGebert/ponytail/tree/main/.openclaw/skills/ponytail-audit",
-   "stars": 221529,
-   "gain7d": 3521,
+   "stars": 222251,
+   "gain7d": 3696,
    "description": "Quality audit of the whole repo: bugs, security, real load, missing tests, speed, and what to delete. Most important first.",
    "categories": [
     "testing"
@@ -1727,8 +1727,8 @@
    "repo": "DietrichGebert/ponytail",
    "path": ".openclaw/skills/ponytail-debt",
    "url": "https://github.com/DietrichGebert/ponytail/tree/main/.openclaw/skills/ponytail-debt",
-   "stars": 221529,
-   "gain7d": 3521,
+   "stars": 222251,
+   "gain7d": 3696,
    "description": "Harvest every shortcut: comment into one debt ledger, so deferrals get tracked instead of forgotten. One-shot report.",
    "categories": [
     "ai"
@@ -1741,8 +1741,8 @@
    "repo": "DietrichGebert/ponytail",
    "path": ".openclaw/skills/ponytail-gain",
    "url": "https://github.com/DietrichGebert/ponytail/tree/main/.openclaw/skills/ponytail-gain",
-   "stars": 221529,
-   "gain7d": 3521,
+   "stars": 222251,
+   "gain7d": 3696,
    "description": "Show ponytail measured impact as a scoreboard: less code, less cost, more speed, from the agentic benchmark averages. One-shot display.",
    "categories": [
     "ai"
@@ -1755,8 +1755,8 @@
    "repo": "anthropics/skills",
    "path": "skills/algorithmic-art",
    "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
-   "stars": 213332,
-   "gain7d": 2608,
+   "stars": 213643,
+   "gain7d": 2555,
    "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to…",
    "categories": [
     "media"
@@ -1771,8 +1771,8 @@
    "repo": "anthropics/skills",
    "path": "skills/brand-guidelines",
    "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
-   "stars": 213332,
-   "gain7d": 2608,
+   "stars": 213643,
+   "gain7d": 2555,
    "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
    "categories": [
     "frontend"
@@ -1785,8 +1785,8 @@
    "repo": "anthropics/skills",
    "path": "skills/canvas-design",
    "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
-   "stars": 213332,
-   "gain7d": 2608,
+   "stars": 213643,
+   "gain7d": 2555,
    "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
    "categories": [
     "docs"
@@ -1799,8 +1799,8 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "path": ".claude/skills/banner-design",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/banner-design",
-   "stars": 175342,
-   "gain7d": 8696,
+   "stars": 176203,
+   "gain7d": 8345,
    "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print…",
    "categories": [
     "marketing",
@@ -1815,8 +1815,8 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "path": ".claude/skills/brand",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/brand",
-   "stars": 175342,
-   "gain7d": 8696,
+   "stars": 176203,
+   "gain7d": 8345,
    "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
    "categories": [
     "frontend"
@@ -1831,8 +1831,8 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "path": ".claude/skills/design-system",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/design-system",
-   "stars": 175342,
-   "gain7d": 8696,
+   "stars": 176203,
+   "gain7d": 8345,
    "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
    "categories": [
     "frontend"
@@ -1847,8 +1847,8 @@
    "repo": "garrytan/gstack",
    "path": "",
    "url": "https://github.com/garrytan/gstack",
-   "stars": 146320,
-   "gain7d": 973,
+   "stars": 146478,
+   "gain7d": 996,
    "description": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
    "categories": [
     "frontend"
@@ -1863,8 +1863,8 @@
    "repo": "garrytan/gstack",
    "path": "autoplan",
    "url": "https://github.com/garrytan/gstack/tree/main/autoplan",
-   "stars": 146320,
-   "gain7d": 973,
+   "stars": 146478,
+   "gain7d": 996,
    "description": "One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)",
    "categories": [
     "dev"
@@ -1877,8 +1877,8 @@
    "repo": "garrytan/gstack",
    "path": "benchmark-models",
    "url": "https://github.com/garrytan/gstack/tree/main/benchmark-models",
-   "stars": 146320,
-   "gain7d": 973,
+   "stars": 146478,
+   "gain7d": 996,
    "description": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
    "categories": [
     "dev"
@@ -1893,8 +1893,8 @@
    "repo": "Leonxlnx/taste-skill",
    "path": "skills/taste-copywriting",
    "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-copywriting",
-   "stars": 134818,
-   "gain7d": 2574,
+   "stars": 135216,
+   "gain7d": 2564,
    "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
    "categories": [
     "frontend"
@@ -1907,8 +1907,8 @@
    "repo": "Leonxlnx/taste-skill",
    "path": "skills/taste-skill",
    "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill",
-   "stars": 134818,
-   "gain7d": 2574,
+   "stars": 135216,
+   "gain7d": 2564,
    "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
    "categories": [
     "frontend"
@@ -1923,8 +1923,8 @@
    "repo": "Leonxlnx/taste-skill",
    "path": "skills/taste-skill/subskills/brand-mark",
    "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill/subskills/brand-mark",
-   "stars": 134818,
-   "gain7d": 2574,
+   "stars": 135216,
+   "gain7d": 2564,
    "description": "Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.",
    "categories": [
     "frontend"
@@ -1939,8 +1939,8 @@
    "repo": "Panniantong/Agent-Reach",
    "path": "agent_reach/skill",
    "url": "https://github.com/Panniantong/Agent-Reach/tree/main/agent_reach/skill",
-   "stars": 129512,
-   "gain7d": 6652,
+   "stars": 130952,
+   "gain7d": 7854,
    "description": "只读读取各平台内容：搜索、读帖、看评论、取字幕、查行情和职位。 Use when 用户提到或贴出链接：小红书/xiaohongshu、B站/bilibili、Twitter/X、Reddit、 YouTube（字幕、转录）、GitHub、V2EX、雪球/股票行情、LinkedIn/Boss直聘 职位、 Instagram、Facebook、小宇宙播客；或说\"帮我搜/看看/读一下这个链接\"而自带网页搜索/读取不可用、失败或拿不到正文； 或要安装、加上/去掉某个平台、登录/退出、看状态、更新、卸载 Agent Reach。 不做：发帖、评论、点赞、私信等任何写操作；不替用户登录、不索要密码。…",
    "categories": [
     "marketing"
@@ -1953,8 +1953,8 @@
    "repo": "JuliusBrussee/caveman",
    "path": "plugins/caveman/skills/cavecrew",
    "url": "https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/cavecrew",
-   "stars": 129349,
-   "gain7d": 1186,
+   "stars": 129535,
+   "gain7d": 1189,
    "description": "When to delegate to `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit) or `cavecrew-reviewer` (diff review) instead of working inline or using `Explore`. Their output is compressed, so main context lasts longer.",
    "categories": [
     "ai"
@@ -1967,8 +1967,8 @@
    "repo": "JuliusBrussee/caveman",
    "path": "plugins/caveman/skills/caveman-compress",
    "url": "https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/caveman-compress",
-   "stars": 129349,
-   "gain7d": 1186,
+   "stars": 129535,
+   "gain7d": 1189,
    "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provider. Trigger: /caveman-compress.",
    "categories": [
     "productivity"
@@ -1984,8 +1984,8 @@
    "repo": "JuliusBrussee/caveman",
    "path": "plugins/caveman/skills/caveman-stats",
    "url": "https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/caveman-stats",
-   "stars": 129349,
-   "gain7d": 1186,
+   "stars": 129535,
+   "gain7d": 1189,
    "description": "Show recorded output and cache-read token usage and mode attribution for the current Claude Code session, or locate the host's native usage report. Trigger: /caveman-stats.",
    "categories": [
     "ai"
@@ -1998,8 +1998,8 @@
    "repo": "thedotmack/claude-mem",
    "path": ".claude/skills/claude-mem-core",
    "url": "https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/claude-mem-core",
-   "stars": 124492,
-   "gain7d": 704,
+   "stars": 124615,
+   "gain7d": 711,
    "description": "How the claude-mem core works, for agents developing in this repo. Use when changing capture, the observer, storage, search, context injection, the viewer/My Work, integrations, install, cloud sync, TeamBrain, or skills, or when explaining how claude-mem works from source. Read AGENTS.md in the…",
    "categories": [
     "ai"
@@ -2012,8 +2012,8 @@
    "repo": "thedotmack/claude-mem",
    "path": ".claude/skills/community-sweep",
    "url": "https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep",
-   "stars": 124492,
-   "gain7d": 704,
+   "stars": 124615,
+   "gain7d": 711,
    "description": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the owner marked experimental) and community issue, triages each against the owner's merge philosophy and the cmem.ai…",
    "categories": [
     "business"
@@ -2029,8 +2029,8 @@
    "repo": "thedotmack/claude-mem",
    "path": "claude-mem-cursor/skills/2026",
    "url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/2026",
-   "stars": 124492,
-   "gain7d": 704,
+   "stars": 124615,
+   "gain7d": 711,
    "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
    "categories": [
     "ai"
@@ -2043,8 +2043,8 @@
    "repo": "heygen-com/hyperframes",
    "path": ".agents/skills/captions-overlay",
    "url": "https://github.com/heygen-com/hyperframes/tree/main/.agents/skills/captions-overlay",
-   "stars": 115996,
-   "gain7d": 4210,
+   "stars": 116667,
+   "gain7d": 4166,
    "description": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video…",
    "categories": [
     "media"
@@ -2057,8 +2057,8 @@
    "repo": "heygen-com/hyperframes",
    "path": ".agents/skills/changelog-video",
    "url": "https://github.com/heygen-com/hyperframes/tree/main/.agents/skills/changelog-video",
-   "stars": 115996,
-   "gain7d": 4210,
+   "stars": 116667,
+   "gain7d": 4166,
    "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained…",
    "categories": [
     "frontend"
@@ -2073,8 +2073,8 @@
    "repo": "heygen-com/hyperframes",
    "path": ".agents/skills/cut-the-curve",
    "url": "https://github.com/heygen-com/hyperframes/tree/main/.agents/skills/cut-the-curve",
-   "stars": 115996,
-   "gain7d": 4210,
+   "stars": 116667,
+   "gain7d": 4166,
    "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow…",
    "categories": [
     "docs"
@@ -2087,8 +2087,8 @@
    "repo": "tt-a1i/archify",
    "path": "archify-pr",
    "url": "https://github.com/tt-a1i/archify/tree/main/archify-pr",
-   "stars": 115208,
-   "gain7d": 2056,
+   "stars": 115660,
+   "gain7d": 2133,
    "description": "Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer optional diagrams for material architecture, flow, schema or async-state changes. Build local packs by default. Publish stories or static…",
    "categories": [
     "dev"
@@ -2103,8 +2103,8 @@
    "repo": "tt-a1i/archify",
    "path": "archify",
    "url": "https://github.com/tt-a1i/archify/tree/main/archify",
-   "stars": 115208,
-   "gain7d": 2056,
+   "stars": 115660,
+   "gain7d": 2133,
    "description": "Use when visualizing requirements, Mermaid or code as architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline or waterfall diagrams. Show a complete behavior on canvas with distinct roles, the key guard or failure and the outcome. Use role sublabels and verified…",
    "categories": [
     "media"
@@ -2119,8 +2119,8 @@
    "repo": "tt-a1i/archify",
    "path": ".agents/skills/archify-review",
    "url": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review",
-   "stars": 115208,
-   "gain7d": 2056,
+   "stars": 115660,
+   "gain7d": 2133,
    "description": "Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use for issue triage, change reviews, and code quality assessments.",
    "categories": [
     "dev",
@@ -2134,8 +2134,8 @@
    "repo": "KnowifyLab/Understand-Anything",
    "path": "understand-anything-plugin/skills/understand-chat",
    "url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-chat",
-   "stars": 98182,
-   "gain7d": 839,
+   "stars": 98320,
+   "gain7d": 884,
    "description": "Use when you need to ask questions about a codebase or understand code using a knowledge graph",
    "categories": [
     "dev"
@@ -2150,8 +2150,8 @@
    "repo": "KnowifyLab/Understand-Anything",
    "path": "understand-anything-plugin/skills/understand-dashboard",
    "url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-dashboard",
-   "stars": 98182,
-   "gain7d": 839,
+   "stars": 98320,
+   "gain7d": 884,
    "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
    "categories": [
     "data"
@@ -2166,8 +2166,8 @@
    "repo": "KnowifyLab/Understand-Anything",
    "path": "understand-anything-plugin/skills/understand-diff",
    "url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-diff",
-   "stars": 98182,
-   "gain7d": 839,
+   "stars": 98320,
+   "gain7d": 884,
    "description": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
    "categories": [
     "dev"
@@ -2180,8 +2180,8 @@
    "repo": "career-ops-hq/career-ops",
    "path": ".agents/skills/career-ops",
    "url": "https://github.com/career-ops-hq/career-ops/tree/main/.agents/skills/career-ops",
-   "stars": 91475,
-   "gain7d": 1482,
+   "stars": 91671,
+   "gain7d": 1492,
    "description": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
    "categories": [
     "docs"
@@ -2194,8 +2194,8 @@
    "repo": "career-ops-hq/career-ops",
    "path": "plugins/apify",
    "url": "https://github.com/career-ops-hq/career-ops/tree/main/plugins/apify",
-   "stars": 91475,
-   "gain7d": 1482,
+   "stars": 91671,
+   "gain7d": 1492,
    "description": "How to scan a job source through an Apify actor as a keyed provider.",
    "categories": [
     "ai"
@@ -2210,8 +2210,8 @@
    "repo": "career-ops-hq/career-ops",
    "path": "plugins/gmail",
    "url": "https://github.com/career-ops-hq/career-ops/tree/main/plugins/gmail",
-   "stars": 91475,
-   "gain7d": 1482,
+   "stars": 91671,
+   "gain7d": 1492,
    "description": "How to pull job leads from a Gmail label into the career-ops pipeline.",
    "categories": [
     "productivity"
@@ -2226,8 +2226,8 @@
    "repo": "cloudflare/security-audit-skill",
    "path": "bench/audit-variants/lean",
    "url": "https://github.com/cloudflare/security-audit-skill/tree/main/bench/audit-variants/lean",
-   "stars": 90964,
-   "gain7d": 1458,
+   "stars": 91266,
+   "gain7d": 1526,
    "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a…",
    "categories": [
     "security",
@@ -2244,8 +2244,8 @@
    "repo": "mvanhorn/last30days-skill",
    "path": "skills/last30days",
    "url": "https://github.com/mvanhorn/last30days-skill/tree/main/skills/last30days",
-   "stars": 88597,
-   "gain7d": 1965,
+   "stars": 88913,
+   "gain7d": 1969,
    "description": "Research the last 30 days; doctor diagnoses broken sources.",
    "categories": [
     "research"
@@ -2261,8 +2261,8 @@
    "repo": "blader/humanizer",
    "path": "",
    "url": "https://github.com/blader/humanizer",
-   "stars": 85577,
-   "gain7d": 2171,
+   "stars": 85918,
+   "gain7d": 2183,
    "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.",
    "categories": [
     "writing"
@@ -2275,8 +2275,8 @@
    "repo": "cathrynlavery/diagram-design",
    "path": "skills/diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design",
-   "stars": 84638,
-   "gain7d": 1137,
+   "stars": 84795,
+   "gain7d": 1084,
    "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric…",
    "categories": [
     "data"
@@ -2291,7 +2291,7 @@
    "repo": "ComposioHQ/awesome-claude-skills",
    "path": "content-research-writer",
    "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer",
-   "stars": 82441,
+   "stars": 82493,
    "gain7d": 382,
    "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership.",
    "categories": [
@@ -2306,7 +2306,7 @@
    "repo": "ComposioHQ/awesome-claude-skills",
    "path": "file-organizer",
    "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer",
-   "stars": 82441,
+   "stars": 82493,
    "gain7d": 382,
    "description": "Intelligently organizes your files and folders across your computer by understanding context, finding duplicates, suggesting better structures, and automating cleanup tasks. Reduces cognitive load and keeps your digital workspace tidy without manual effort.",
    "categories": [
@@ -2320,7 +2320,7 @@
    "repo": "ComposioHQ/awesome-claude-skills",
    "path": "image-enhancer",
    "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer",
-   "stars": 82441,
+   "stars": 82493,
    "gain7d": 382,
    "description": "Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for preparing images for presentations, documentation, or social media posts.",
    "categories": [
@@ -2334,8 +2334,8 @@
    "repo": "shareAI-lab/learn-claude-code",
    "path": "skills/agent-builder",
    "url": "https://github.com/shareAI-lab/learn-claude-code/tree/main/skills/agent-builder",
-   "stars": 82165,
-   "gain7d": 252,
+   "stars": 82183,
+   "gain7d": 244,
    "description": "Design and build AI agents for any domain. Use when users: (1) ask to \"create an agent\", \"build an assistant\", or \"design an AI system\" (2) want to understand agent architecture, agentic patterns, or autonomous AI (3) need help with capabilities, subagents, planning, or skill mechanisms (4) ask…",
    "categories": [
     "ai"
@@ -2350,8 +2350,8 @@
    "repo": "shareAI-lab/learn-claude-code",
    "path": "skills/code-review",
    "url": "https://github.com/shareAI-lab/learn-claude-code/tree/main/skills/code-review",
-   "stars": 82165,
-   "gain7d": 252,
+   "stars": 82183,
+   "gain7d": 244,
    "description": "Perform thorough code reviews with security, performance, and maintainability analysis. Use when user asks to review code, check for bugs, or audit a codebase.",
    "categories": [
     "dev"
@@ -2367,8 +2367,8 @@
    "repo": "shareAI-lab/learn-claude-code",
    "path": "skills/mcp-builder",
    "url": "https://github.com/shareAI-lab/learn-claude-code/tree/main/skills/mcp-builder",
-   "stars": 82165,
-   "gain7d": 252,
+   "stars": 82183,
+   "gain7d": 244,
    "description": "Build MCP (Model Context Protocol) servers that give Claude new capabilities. Use when user wants to create an MCP server, add tools to Claude, or integrate external services.",
    "categories": [
     "ai"
@@ -2383,8 +2383,8 @@
    "repo": "tw93/Mole",
    "path": "skills/mole",
    "url": "https://github.com/tw93/Mole/tree/main/skills/mole",
-   "stars": 79378,
-   "gain7d": 596,
+   "stars": 79475,
+   "gain7d": 613,
    "description": "Drive the Mole CLI (`mo`) on macOS, Windows or Linux: find what uses disk space, preview and run cleanup, uninstall apps, and read system health and cleanup history. Use before running any `mo` command. Not for editing Mole source code.",
    "categories": [
     "dev"
@@ -2400,8 +2400,8 @@
    "repo": "tw93/Mole",
    "path": ".claude/skills/release-flow",
    "url": "https://github.com/tw93/Mole/tree/main/.claude/skills/release-flow",
-   "stars": 79378,
-   "gain7d": 596,
+   "stars": 79475,
+   "gain7d": 613,
    "description": "Mole CLI release runbook for distribution channels, pre-flight checks, capital-V tags, artifacts, and curated-note handoff. Use when assessing or executing a Mole release. Not for release-note copy alone or ordinary code review.",
    "categories": [
     "dev"
@@ -2416,8 +2416,8 @@
    "repo": "tw93/Mole",
    "path": ".claude/skills/release-notes",
    "url": "https://github.com/tw93/Mole/tree/main/.claude/skills/release-notes",
-   "stars": 79378,
-   "gain7d": 596,
+   "stars": 79475,
+   "gain7d": 613,
    "description": "Publish curated release notes for an existing Mole `V<version>` tag, including bilingual format, `gh release edit`, contributor thanks, and reactions. Use only when explicitly asked to edit or publish Mole release notes. Not for release readiness, tagging, or code review.",
    "categories": [
     "productivity"
@@ -2433,8 +2433,8 @@
    "repo": "coreyhaines31/marketingskills",
    "path": "skills/ab-testing",
    "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing",
-   "stars": 69260,
-   "gain7d": 1548,
+   "stars": 69555,
+   "gain7d": 1631,
    "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level…",
    "categories": [
     "testing"
@@ -2447,8 +2447,8 @@
    "repo": "coreyhaines31/marketingskills",
    "path": "skills/ad-creative",
    "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative",
-   "stars": 69260,
-   "gain7d": 1548,
+   "stars": 69555,
+   "gain7d": 1631,
    "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells…",
    "categories": [
     "marketing"
@@ -2461,8 +2461,8 @@
    "repo": "coreyhaines31/marketingskills",
    "path": "skills/ads",
    "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads",
-   "stars": 69260,
-   "gain7d": 1548,
+   "stars": 69555,
+   "gain7d": 1631,
    "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of…",
    "categories": [
     "marketing"
@@ -2475,8 +2475,8 @@
    "repo": "K-Dense-AI/scientific-agent-skills",
    "path": "skills/13c-metabolic-flux",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/13c-metabolic-flux",
-   "stars": 62107,
-   "gain7d": 780,
+   "stars": 62210,
+   "gain7d": 745,
    "description": "Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulation, constrained multistart fitting, and flux-profile diagnostics. Use for 13C-MFA, carbon tracing, mass isotopomer distributions (MDVs/MIDs), positional…",
    "categories": [
     "research"
@@ -2492,8 +2492,8 @@
    "repo": "K-Dense-AI/scientific-agent-skills",
    "path": "skills/adaptyv",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/adaptyv",
-   "stars": 62107,
-   "gain7d": 780,
+   "stars": 62210,
+   "gain7d": 745,
    "description": "Uses the Adaptyv Bio Foundry API and Python SDK to design protein characterization experiments, estimate costs, submit sequences, monitor laboratory progress, and retrieve results. Applies to Adaptyv Foundry, its target catalog, binding screening and affinity assays, thermostability, expression…",
    "categories": [
     "dev"
@@ -2509,8 +2509,8 @@
    "repo": "K-Dense-AI/scientific-agent-skills",
    "path": "skills/aeon",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/aeon",
-   "stars": 62107,
-   "gain7d": 780,
+   "stars": 62210,
+   "gain7d": 745,
    "description": "This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working with temporal data, sequential patterns, or time-indexed observations requiring specialized…",
    "categories": [
     "education"
@@ -2523,8 +2523,8 @@
    "repo": "anthropics/claude-cookbooks",
    "path": "skills/custom_skills/analyzing-financial-statements",
    "url": "https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills/analyzing-financial-statements",
-   "stars": 56984,
-   "gain7d": 365,
+   "stars": 57027,
+   "gain7d": 375,
    "description": "This skill calculates key financial ratios and metrics from financial statement data for investment analysis",
    "categories": [
     "business"
@@ -2539,8 +2539,8 @@
    "repo": "anthropics/claude-cookbooks",
    "path": "skills/custom_skills/applying-brand-guidelines",
    "url": "https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills/applying-brand-guidelines",
-   "stars": 56984,
-   "gain7d": 365,
+   "stars": 57027,
+   "gain7d": 375,
    "description": "This skill applies consistent corporate branding and styling to all generated documents including colors, fonts, layouts, and messaging",
    "categories": [
     "frontend"
@@ -2555,8 +2555,8 @@
    "repo": "anthropics/claude-cookbooks",
    "path": "skills/custom_skills/creating-financial-models",
    "url": "https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills/creating-financial-models",
-   "stars": 56984,
-   "gain7d": 365,
+   "stars": 57027,
+   "gain7d": 375,
    "description": "This skill provides an advanced financial modeling suite with DCF analysis, sensitivity testing, Monte Carlo simulations, and scenario planning for investment decisions",
    "categories": [
     "business"
@@ -2571,8 +2571,8 @@
    "repo": "anthropics/claude-plugins-official",
    "path": "external_plugins/discord/skills/access",
    "url": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/access",
-   "stars": 50886,
-   "gain7d": 489,
+   "stars": 50943,
+   "gain7d": 479,
    "description": "Manage Discord channel access — approve pairings, edit allowlists, set DM/group policy. Use when the user asks to pair, approve someone, check who's allowed, or change policy for the Discord channel.",
    "categories": [
     "ai"
@@ -2585,8 +2585,8 @@
    "repo": "anthropics/claude-plugins-official",
    "path": "external_plugins/discord/skills/configure",
    "url": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/configure",
-   "stars": 50886,
-   "gain7d": 489,
+   "stars": 50943,
+   "gain7d": 479,
    "description": "Set up the Discord channel — save the bot token and review access policy. Use when the user pastes a Discord bot token, asks to configure Discord, asks \"how do I set this up\" or \"who can reach me,\" or wants to check channel status.",
    "categories": [
     "ai"
@@ -2601,8 +2601,8 @@
    "repo": "anthropics/claude-plugins-official",
    "path": "external_plugins/imessage/skills/access",
    "url": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/imessage/skills/access",
-   "stars": 50886,
-   "gain7d": 489,
+   "stars": 50943,
+   "gain7d": 479,
    "description": "Manage iMessage channel access — approve pairings, edit allowlists, set DM/group policy. Use when the user asks to pair, approve someone, check who's allowed, or change policy for the iMessage channel.",
    "categories": [
     "ai"
@@ -2615,8 +2615,8 @@
    "repo": "luongnv89/claude-howto",
    "path": ".claude/skills/lesson-quiz",
    "url": "https://github.com/luongnv89/claude-howto/tree/main/.claude/skills/lesson-quiz",
-   "stars": 48176,
-   "gain7d": 90,
+   "stars": 48188,
+   "gain7d": 93,
    "description": "Test a learner on a single Claude Code tutorial lesson (01-10) with 10 questions, scoring answers and flagging weak spots. Use before, during, or after a lesson. Don't use for whole-tutorial assessment or explaining a topic instead of testing it.",
    "categories": [
     "education",
@@ -2630,8 +2630,8 @@
    "repo": "luongnv89/claude-howto",
    "path": ".claude/skills/self-assessment",
    "url": "https://github.com/luongnv89/claude-howto/tree/main/.claude/skills/self-assessment",
-   "stars": 48176,
-   "gain7d": 90,
+   "stars": 48188,
+   "gain7d": 93,
    "description": "Comprehensive Claude Code self-assessment and learning path advisor. Runs a multi-category quiz covering 10 feature areas, produces a detailed skill profile with per-topic scores, identifies specific gaps, and generates a personalized learning path with prioritized next steps. Use when asked to…",
    "categories": [
     "education"
@@ -2644,8 +2644,8 @@
    "repo": "luongnv89/claude-howto",
    "path": "03-skills/blog-draft",
    "url": "https://github.com/luongnv89/claude-howto/tree/main/03-skills/blog-draft",
-   "stars": 48176,
-   "gain7d": 90,
+   "stars": 48188,
+   "gain7d": 93,
    "description": "Draft a blog post from ideas and resources. Use when users want to write a blog post, create content from research, or draft articles. Guides through research, brainstorming, outlining, and iterative drafting with version control.",
    "categories": [
     "writing"
@@ -2658,8 +2658,8 @@
    "repo": "mukul975/Anthropic-Cybersecurity-Skills",
    "path": "skills/abusing-dpapi-for-credential-access",
    "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/abusing-dpapi-for-credential-access",
-   "stars": 38334,
-   "gain7d": 363,
+   "stars": 38369,
+   "gain7d": 337,
    "description": "Extract and decrypt Windows DPAPI-protected secrets (Credential Manager, browser logins/cookies, Wi-Fi credentials, KeePass keys) online or offline using SharpDPAPI, SharpChrome, Mimikatz, or Impacket's dpapi.py, including domain-wide decryption via the DPAPI backup key. Use during authorized…",
    "categories": [
     "security"
@@ -2675,8 +2675,8 @@
    "repo": "mukul975/Anthropic-Cybersecurity-Skills",
    "path": "skills/abusing-shadow-credentials-for-privesc",
    "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/abusing-shadow-credentials-for-privesc",
-   "stars": 38334,
-   "gain7d": 363,
+   "stars": 38369,
+   "gain7d": 337,
    "description": "Take over Active Directory accounts by writing attacker-controlled public keys to msDS-KeyCredentialLink (Shadow Credentials) with pyWhisker, Whisker, or Certipy, then authenticate via PKINIT to recover the target's NT hash without a password reset. Use when BloodHound shows…",
    "categories": [
     "writing"
@@ -2692,8 +2692,8 @@
    "repo": "mukul975/Anthropic-Cybersecurity-Skills",
    "path": "skills/achieving-cmmc-level-2-compliance",
    "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/achieving-cmmc-level-2-compliance",
-   "stars": 38334,
-   "gain7d": 363,
+   "stars": 38369,
+   "gain7d": 337,
    "description": "Prepare a defense-contractor environment for CMMC Level 2 certification: scope CUI and FCI, implement the 110 NIST SP 800-171 Rev 2 security requirements across 14 families, compute the SPRS score with the DoD Assessment Methodology, manage a compliant POA&M, and ready the organization for a C3PAO…",
    "categories": [
     "business"
@@ -2708,8 +2708,8 @@
    "repo": "AgriciDaniel/claude-seo",
    "path": "extensions/banana/skills/seo-image-gen",
    "url": "https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/banana/skills/seo-image-gen",
-   "stars": 37211,
-   "gain7d": 669,
+   "stars": 37301,
+   "gain7d": 645,
    "description": "AI image generation for SEO assets: OG/social preview images, blog hero images, schema images, product photography, infographics. Powered by Gemini via nanobanana-mcp. Requires banana extension installed. Use when the user wants an SEO asset and says \"OG image\", \"social preview\", \"hero image\"…",
    "categories": [
     "media"
@@ -2724,8 +2724,8 @@
    "repo": "AgriciDaniel/claude-seo",
    "path": "extensions/bing-webmaster/skills/seo-bing",
    "url": "https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/bing-webmaster/skills/seo-bing",
-   "stars": 37211,
-   "gain7d": 669,
+   "stars": 37301,
+   "gain7d": 645,
    "description": "Bing Webmaster Tools + IndexNow extension. Microsoft Copilot citations are fed by the Bing index; this skill makes Bing visibility, link data, and IndexNow URL submission first-class.",
    "categories": [
     "marketing"
@@ -2740,8 +2740,8 @@
    "repo": "AgriciDaniel/claude-seo",
    "path": "extensions/dataforseo/skills/seo-dataforseo",
    "url": "https://github.com/AgriciDaniel/claude-seo/tree/main/extensions/dataforseo/skills/seo-dataforseo",
-   "stars": 37211,
-   "gain7d": 669,
+   "stars": 37301,
+   "gain7d": 645,
    "description": "Live SEO data via DataForSEO MCP server: SERP analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competitor and content analysis, business listings, AI visibility (LLM mention tracking), and domain analytics. Requires DataForSEO extension…",
    "categories": [
     "ai"
@@ -2756,8 +2756,8 @@
    "repo": "vercel-labs/agent-skills",
    "path": "skills/composition-patterns",
    "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
-   "stars": 36501,
-   "gain7d": 286,
+   "stars": 36539,
+   "gain7d": 281,
    "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs. Triggers on tasks involving compound components, render props, context providers, or component architecture. Includes React 19…",
    "categories": [
     "dev"
@@ -2770,8 +2770,8 @@
    "repo": "vercel-labs/agent-skills",
    "path": "skills/deploy-to-vercel",
    "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
-   "stars": 36501,
-   "gain7d": 286,
+   "stars": 36539,
+   "gain7d": 281,
    "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
    "categories": [
     "devops"
@@ -2787,8 +2787,8 @@
    "repo": "vercel-labs/agent-skills",
    "path": "skills/react-best-practices",
    "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
-   "stars": 36501,
-   "gain7d": 286,
+   "stars": 36539,
+   "gain7d": 281,
    "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle…",
    "categories": [
     "dev"
@@ -2801,8 +2801,8 @@
    "repo": "NVIDIA/SkillSpector",
    "path": "skills/skill-inspector",
    "url": "https://github.com/NVIDIA/SkillSpector/tree/main/skills/skill-inspector",
-   "stars": 31093,
-   "gain7d": 794,
+   "stars": 31209,
+   "gain7d": 812,
    "description": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
    "categories": [
     "ai"
@@ -2817,8 +2817,8 @@
    "repo": "jarrodwatts/claude-hud",
    "path": "skills/hud",
    "url": "https://github.com/jarrodwatts/claude-hud/tree/main/skills/hud",
-   "stars": 29452,
-   "gain7d": 25,
+   "stars": 29457,
+   "gain7d": 21,
    "description": "Set up, check, change, preview, or report a problem with the claude-hud status line. Use when the user mentions the HUD or status line, wants something shown or hidden below the input, says it is blank, broken or wrong, or sees \"Type /hud to fix it\".",
    "categories": [
     "dev"
@@ -2831,8 +2831,8 @@
    "repo": "phuryn/pm-skills",
    "path": "pm-data-analytics/skills/ab-test-analysis",
    "url": "https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/ab-test-analysis",
-   "stars": 29102,
-   "gain7d": 201,
+   "stars": 29121,
+   "gain7d": 199,
    "description": "Analyze A/B test results with statistical significance, sample size validation, confidence intervals, and ship/extend/stop recommendations. Use when evaluating experiment results, checking if a test reached significance, interpreting split test data, or deciding whether to ship a variant.",
    "categories": [
     "testing"
@@ -2845,8 +2845,8 @@
    "repo": "phuryn/pm-skills",
    "path": "pm-data-analytics/skills/cohort-analysis",
    "url": "https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/cohort-analysis",
-   "stars": 29102,
-   "gain7d": 201,
+   "stars": 29121,
+   "gain7d": 199,
    "description": "Perform cohort analysis on user engagement data — retention curves, feature adoption trends, and segment-level insights. Use when analyzing user retention by cohort, studying feature adoption over time, investigating churn patterns, or identifying engagement trends.",
    "categories": [
     "ai"
@@ -2859,8 +2859,8 @@
    "repo": "phuryn/pm-skills",
    "path": "pm-data-analytics/skills/sql-queries",
    "url": "https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/sql-queries",
-   "stars": 29102,
-   "gain7d": 201,
+   "stars": 29121,
+   "gain7d": 199,
    "description": "Generate SQL queries from natural language descriptions. Supports BigQuery, PostgreSQL, MySQL, and other dialects. Reads database schemas from uploaded diagrams or documentation. Use when writing SQL, building data reports, exploring databases, or translating business questions into queries.",
    "categories": [
     "data"
@@ -2873,8 +2873,8 @@
    "repo": "google/skills",
    "path": "skills/cloud/agent-platform-skill-registry",
    "url": "https://github.com/google/skills/tree/main/skills/cloud/agent-platform-skill-registry",
-   "stars": 27922,
-   "gain7d": 1413,
+   "stars": 27972,
+   "gain7d": 1034,
    "description": "Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills. Use this skill to enable agents to register functionality or discover new capabilities.",
    "categories": [
     "other"
@@ -2890,8 +2890,8 @@
    "repo": "google/skills",
    "path": "skills/cloud/alloydb-basics",
    "url": "https://github.com/google/skills/tree/main/skills/cloud/alloydb-basics",
-   "stars": 27922,
-   "gain7d": 1413,
+   "stars": 27972,
+   "gain7d": 1034,
    "description": "Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB Model Context Protocol (MCP) tools for automated database operations. Use when creating, configuring, or administering AlloyDB databases. Do NOT use for general PostgreSQL instances (e.g. Cloud SQL) or…",
    "categories": [
     "data"
@@ -2906,8 +2906,8 @@
    "repo": "google/skills",
    "path": "skills/cloud/bigquery-basics",
    "url": "https://github.com/google/skills/tree/main/skills/cloud/bigquery-basics",
-   "stars": 27922,
-   "gain7d": 1413,
+   "stars": 27972,
+   "gain7d": 1034,
    "description": "Manages datasets, tables, and jobs in BigQuery. Use when you need to interact with BigQuery, run SQL queries, manage BigQuery resources (datasets, tables, views), or perform basic data ingestion and analysis.",
    "categories": [
     "data"
@@ -2920,8 +2920,8 @@
    "repo": "EveryInc/compound-engineering-plugin",
    "path": ".agents/skills/ce-skill-work",
    "url": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/.agents/skills/ce-skill-work",
-   "stars": 26581,
-   "gain7d": 45,
+   "stars": 26585,
+   "gain7d": 43,
    "description": "Applies this repository's skill-authoring standard as a procedure. Use for any change to, or judgment about, a file under skills/** — a SKILL.md, a reference, a persona prompt, a bundled script's instructions: creating a skill, editing one, reviewing a skill change, or acting on review feedback…",
    "categories": [
     "ai"
@@ -2934,8 +2934,8 @@
    "repo": "EveryInc/compound-engineering-plugin",
    "path": "skills/afg",
    "url": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/skills/afg",
-   "stars": 26581,
-   "gain7d": 45,
+   "stars": 26585,
+   "gain7d": 43,
    "description": "Autonomous mode for a repository: one scheduled run picks the next enabled job, delegates it, and lands, babysits, closes, or parks the result within saved tolerances. Use only when the user or a schedule invokes it by name, or asks to set up or change a repository's autonomous mode, its contract…",
    "categories": [
     "business"
@@ -2950,8 +2950,8 @@
    "repo": "EveryInc/compound-engineering-plugin",
    "path": "skills/ce-babysit-pr",
    "url": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/skills/ce-babysit-pr",
-   "stars": 26581,
-   "gain7d": 45,
+   "stars": 26585,
+   "gain7d": 43,
    "description": "Babysits an open GitHub PR until merge-ready, first judging whether an old PR still belongs. Use when asked to watch a PR over time or update an old one — not for one-shot comment resolution or one CI failure. GitHub (incl. Enterprise) only.",
    "categories": [
     "dev"
@@ -2964,8 +2964,8 @@
    "repo": "zhouxiaoka/autoclip",
    "path": "skills/autoclip",
    "url": "https://github.com/zhouxiaoka/autoclip/tree/main/skills/autoclip",
-   "stars": 25608,
-   "gain7d": 782,
+   "stars": 25695,
+   "gain7d": 802,
    "description": "用 AutoClip 把一条 YouTube / B 站链接，或本地长视频（讲座、访谈、播客、课程），做成各平台成片、封面、发布文案和 ZIP 发布包。 当用户要「出片」「做封面」「写发布文案」「打包发布」「从这个链接做短视频」时使用。 只要原始高光切片、合集，或把旧切片发到 Upload-Post 时不要用这份说明，改读 references/legacy.md。",
    "categories": [
     "ai",
@@ -2982,8 +2982,8 @@
    "repo": "zhouxiaoka/autoclip",
    "path": "skills/product-board",
    "url": "https://github.com/zhouxiaoka/autoclip/tree/main/skills/product-board",
-   "stars": 25608,
-   "gain7d": 782,
+   "stars": 25695,
+   "gain7d": 802,
    "description": "维护 AutoClip 的公开社区看板。当用户要看社区反馈、整理功能呼声、把一条讨论放进路线图、 或问 GitHub Discussions、Projects、Quackback、Featurebase 该怎么接时使用。 想法留在 Discussions，只有人确认后才开 Issue。",
    "categories": [
     "dev"
@@ -2996,8 +2996,8 @@
    "repo": "zhouxiaoka/autoclip",
    "path": "skills/template-cloner",
    "url": "https://github.com/zhouxiaoka/autoclip/tree/main/skills/template-cloner",
-   "stars": 25608,
-   "gain7d": 782,
+   "stars": 25695,
+   "gain7d": 802,
    "description": "将一条爆款切片参考视频（.mp4/.mov）、几张小红书/抖音截图，或风格需求描述， 逆向拆解并克隆成符合 AutoClip TemplateSpec v2 契约的动态成片模板包， 完成安全与契约校验、一键热安装到本机 AutoClip，或打包发布到 GitHub Releases catalog.json。 当用户说「克隆这个视频样式」「扒一下这条切片模板」「做一个类似小红书/访谈风格的成片模板」时使用。",
    "categories": [
     "dev"
@@ -3010,8 +3010,8 @@
    "repo": "slopus/happy",
    "path": ".agents/skills/agent-browser",
    "url": "https://github.com/slopus/happy/tree/main/.agents/skills/agent-browser",
-   "stars": 25229,
-   "gain7d": 56,
+   "stars": 25238,
+   "gain7d": 59,
    "description": "Browser automation CLI for AI agents. Use this when asked to test something in a real browser.",
    "categories": [
     "ai"
@@ -3026,8 +3026,8 @@
    "repo": "slopus/happy",
    "path": ".agents/skills/control-flow",
    "url": "https://github.com/slopus/happy/tree/main/.agents/skills/control-flow",
-   "stars": 25229,
-   "gain7d": 56,
+   "stars": 25238,
+   "gain7d": 59,
    "description": "Analyze and design control flows and data structures. Produces compact ASCII tree diagrams showing triggers, call chains, payload shapes, state mutations, and re-render effects. Use when user asks to diagram, trace, visualize, or design a flow or data structure.",
    "categories": [
     "frontend"
@@ -3038,12 +3038,328 @@
  ],
  "newest": [
   {
+   "name": "100x-adhd",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "path": "skills/100x-adhd",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/skills/100x-adhd",
+   "stars": 12390,
+   "gain7d": 3234,
+   "description": "Use for /100x-adhd, or when the owner wants short back and forth: 'adhd mode', 'go back and forth with me', 'ask me questions', 'talk it through'. Small turns: at most three points, one question, then wait. It answers questions about the project and shapes a loose idea into a brief, one question at…",
+   "categories": [
+    "ai"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "100x-bakeoff",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "path": "skills/100x-bakeoff",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/skills/100x-bakeoff",
+   "stars": 12390,
+   "gain7d": 3234,
+   "description": "Use for /100x-bakeoff, or when the owner asks whether 100x makes better prototypes than the same agent without it: 'does 100x help', 'run the bake-off', 'compare with and without the skill'. Runs a blind skill-off against skill-on comparison from the protocol and answers with one honest paragraph…",
+   "categories": [
+    "testing"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "100x-continue",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "path": "skills/100x-continue",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/tree/main/skills/100x-continue",
+   "stars": 12390,
+   "gain7d": 3234,
+   "description": "Use for /100x-continue, or when a 100x run stopped and the owner says to pick it up: 'continue the run', 'resume the 100x run'. A watchdog message asks for the same. Resumes the unfinished run in this folder from its last true state.",
+   "categories": [
+    "ai"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "aerial-sdk-troubleshooting",
+   "repo": "NVIDIA/skills",
+   "path": "skills/aerial-sdk-troubleshooting",
+   "url": "https://github.com/NVIDIA/skills/tree/main/skills/aerial-sdk-troubleshooting",
+   "stars": 4667,
+   "gain7d": 71,
+   "description": "Diagnose and fix Aerial SDK (cuBB) build, deploy, and run failures. Use when the user reports build errors such as nvcc out of memory or \"could not find preset\", runtime errors such as pyaerial ImportError (libcuphy.so), nvIPC attach failures, cell configuration errors, YAML version mismatch…",
+   "categories": [
+    "frontend"
+   ],
+   "risk": "high",
+   "flags": [
+    "destructive"
+   ]
+  },
+  {
+   "name": "video-story",
+   "repo": "digitalsamba/agent-video-toolkit",
+   "path": ".claude/skills/video-story",
+   "url": "https://github.com/digitalsamba/agent-video-toolkit/tree/main/.claude/skills/video-story",
+   "stars": 3221,
+   "gain7d": 88,
+   "description": "Beta. Turn an idea into a script and storyboard that hold together before anything is animated, then have people watch a rough cut. Use when the person asks for video-story by name, or asks for help with a video's story, script, storyboard, shot list or animatic (a script that feels flat or like a…",
+   "categories": [
+    "media"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts"
+   ]
+  },
+  {
+   "name": "shein",
+   "repo": "lusor-ai/lusor",
+   "path": "skills-unverified/shein",
+   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/shein",
+   "stars": 3155,
+   "gain7d": 2696,
+   "description": "Compare clothing on SHEIN for Android as a guest, verify prices for selected sizes and recover filters when results change.",
+   "categories": [
+    "devops"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "temu",
+   "repo": "lusor-ai/lusor",
+   "path": "skills-unverified/temu",
+   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/temu",
+   "stars": 3155,
+   "gain7d": 2696,
+   "description": "Check a shoe on an open Temu Android product page. Compare colours, verify UK and EU sizing, and check the price for a specific variant before shipping.",
+   "categories": [
+    "devops"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "ai-search-visibility",
+   "repo": "lusor-ai/lusor",
+   "path": "kits/ai-search-visibility",
+   "url": "https://github.com/lusor-ai/lusor/tree/main/kits/ai-search-visibility",
+   "stars": 3155,
+   "gain7d": 2696,
+   "description": "Check how a brand appears and gets cited across mobile AI search engines on a real Android or iPhone browser, returning structured JSON with status, mention flag, rank, cited URLs, and mentioned brands.",
+   "categories": [
+    "frontend"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts",
+    "secrets"
+   ]
+  },
+  {
+   "name": "talking-head-guide",
+   "repo": "ChatCut-Inc/agent-plugin",
+   "path": "antigravity/skills/talking-head-guide",
+   "url": "https://github.com/ChatCut-Inc/agent-plugin/tree/main/antigravity/skills/talking-head-guide",
+   "stars": 1245,
+   "gain7d": 27,
+   "description": "Guide for editing speech-led videos where spoken delivery or conversation drives the cut — single-speaker talking-head / 口播, two- or multi-speaker interview / 访谈, video podcast, lecture, tutorial, course, and similar formats. Load before analyzing, planning, or performing non-trivial edits of those…",
+   "categories": [
+    "media"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "asset-import",
+   "repo": "ChatCut-Inc/agent-plugin",
+   "path": "codex-web/skills/asset-import",
+   "url": "https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex-web/skills/asset-import",
+   "stars": 1245,
+   "gain7d": 27,
+   "description": "Import local or downloaded media, or relink missing media to an existing ChatCut asset, through the hosted Codex plugin. Use the editor loopback bridge when the editor and files are on the same machine; use the upload helper for imports otherwise. Desktop MCP sessions use their own built-in import…",
+   "categories": [
+    "ai"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts",
+    "secrets"
+   ]
+  },
+  {
+   "name": "create-motion-graphics",
+   "repo": "ChatCut-Inc/agent-plugin",
+   "path": "codex-web/skills/create-motion-graphics",
+   "url": "https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex-web/skills/create-motion-graphics",
+   "stars": 1245,
+   "gain7d": 27,
+   "description": "Use when Codex uses the ChatCut plugin (chatcut MCP server) to add, create, hand-author, patch, or place Motion Graphic JSX assets. Covers reference browsing, direct inline JSX authoring, editable properties, asset binding, timeline placement, and composed verification.",
+   "categories": [
+    "ai"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "sync-to-repo",
+   "repo": "orwa-mahmoud/nightshift",
+   "path": "plugins/nightshift/skills/sync-to-repo",
+   "url": "https://github.com/orwa-mahmoud/nightshift/tree/main/plugins/nightshift/skills/sync-to-repo",
+   "stars": 366,
+   "gain7d": -7,
+   "description": "Copy chosen Nightshift records, by default the decisions people approved, into the team's repository for teammates who do not use Nightshift, by the project's own instructions; only when the person asks, and only after their yes.",
+   "categories": [
+    "ai"
+   ],
+   "risk": "medium",
+   "flags": [
+    "secrets"
+   ]
+  },
+  {
+   "name": "apify-b2b-company-lists",
+   "repo": "apify/awesome-skills",
+   "path": "skills/apify-b2b-company-lists",
+   "url": "https://github.com/apify/awesome-skills/tree/main/skills/apify-b2b-company-lists",
+   "stars": 324,
+   "gain7d": 2,
+   "description": "Build B2B company lists and firmographic cards with three Apify Actors by the same author: filter 115M+ companies by country, industry, HQ city, founding year, headcount and last funding round with a free count first (b2bsearch/company-database-search), turn a list of website domains into company…",
+   "categories": [
+    "frontend"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "apify-citation-verification",
+   "repo": "apify/awesome-skills",
+   "path": "skills/apify-citation-verification",
+   "url": "https://github.com/apify/awesome-skills/tree/main/skills/apify-citation-verification",
+   "stars": 324,
+   "gain7d": 2,
+   "description": "Check a reference list for fake, mismatched or retracted papers before anyone sees it, then format the verified ones. Routes \"are these citations real\", \"check my references for hallucinated papers\", \"find retracted papers in this bibliography\", \"verify these DOIs\", \"format these references in APA…",
+   "categories": [
+    "research"
+   ],
+   "risk": "medium",
+   "flags": [
+    "secrets"
+   ]
+  },
+  {
+   "name": "apify-commercial-permit-review",
+   "repo": "apify/awesome-skills",
+   "path": "skills/apify-commercial-permit-review",
+   "url": "https://github.com/apify/awesome-skills/tree/main/skills/apify-commercial-permit-review",
+   "stars": 324,
+   "gain7d": 2,
+   "description": "Check non-residential building permits in Calgary and Winnipeg for a building supplier. Use for 'which permits actually name a contractor?', 'separate applicants from contractors before a CRM import' or 'what changed on my Canadian fit-out watchlist?'. Review an existing export or prepare a capped…",
+   "categories": [
+    "marketing"
+   ],
+   "risk": "medium",
+   "flags": [
+    "secrets"
+   ]
+  },
+  {
+   "name": "embody-runners",
+   "repo": "LambdaTest/embody",
+   "path": "docs/embody-runners",
+   "url": "https://github.com/LambdaTest/embody/tree/main/docs/embody-runners",
+   "stars": 132,
+   "gain7d": 7,
+   "description": "Use embody runners for TestMu Embody Runners, the GitHub Actions runners that run a workflow job on TestMu Embody (runs-on: embody-…). Choose it to set TestMu Embody Runners up, to move a workflow job off GitHub's or Blacksmith's runners, to find a GitHub Actions job or its runner session, read a…",
+   "categories": [
+    "dev"
+   ],
+   "risk": "high",
+   "flags": [
+    "network",
+    "destructive"
+   ]
+  },
+  {
+   "name": "3d-museum",
+   "repo": "mintdotgg/mint-threejs-skills",
+   "path": "plugins/mint-3d-museum/skills/3d-museum",
+   "url": "https://github.com/mintdotgg/mint-threejs-skills/tree/main/plugins/mint-3d-museum/skills/3d-museum",
+   "stars": 130,
+   "gain7d": 2,
+   "description": "Shows 98 real museum objects in 3D in the chat and tells their stories from the museum's records - dinosaurs and fossils, skulls and teeth, corals and fish, statues, Lincoln's life masks, Amelia Earhart's flight suit, Charlie Parker's saxophone, the Bell X-1, early telegraphs and motors, Chinese…",
+   "categories": [
+    "media",
+    "education"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "3d-models-for-games",
+   "repo": "mintdotgg/mint-threejs-skills",
+   "path": "plugins/mint-game-models/skills/3d-models-for-games",
+   "url": "https://github.com/mintdotgg/mint-threejs-skills/tree/main/plugins/mint-game-models/skills/3d-models-for-games",
+   "stars": 130,
+   "gain7d": 2,
+   "description": "Finds free 3D models for Roblox, Unity, Godot, Unreal and Blender games - trees, cars, furniture, animals, characters and NPCs, castles, weapons, food, props, low-poly or realistic - and puts them into the open project in their real size, standing on the ground, with colliders. The models are CC0…",
+   "categories": [
+    "media"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "vocabulary-trainer",
+   "repo": "mintdotgg/mint-threejs-skills",
+   "path": "plugins/mint-vocabulary-trainer/skills/vocabulary-trainer",
+   "url": "https://github.com/mintdotgg/mint-threejs-skills/tree/main/plugins/mint-vocabulary-trainer/skills/vocabulary-trainer",
+   "stars": 130,
+   "gain7d": 2,
+   "description": "Teaches vocabulary in any language with 280 everyday objects that the learner sees in 3D in the chat - kitchen, food, clothes, tools, animals, city, vehicles, people, holidays. Use when someone wants to learn or practice English, Spanish, French, German, Italian, Portuguese, Japanese, Korean…",
+   "categories": [
+    "docs"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "suede-pack-ship",
+   "repo": "JasonColapietro/suede-creator-skills",
+   "path": "skills/suede-pack-ship",
+   "url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-pack-ship",
+   "stars": 124,
+   "gain7d": 1,
+   "description": "Use when asked to \"ship a Suede skill\", add a skill to Suede Skills or refresh a first-party listing after a pack change. Check registration, rebuild cards and docs, pin the reviewed files, verify the current theme and flag version drift or a stale changelog. NOT FOR: shipping an app, general code…",
+   "categories": [
+    "dev"
+   ],
+   "risk": "low",
+   "flags": []
+  },
+  {
+   "name": "suede-upskill",
+   "repo": "JasonColapietro/suede-creator-skills",
+   "path": "skills/suede-upskill",
+   "url": "https://github.com/JasonColapietro/suede-creator-skills/tree/main/skills/suede-upskill",
+   "stars": 124,
+   "gain7d": 1,
+   "description": "Use when explicitly asked to \"find recurring agent rework\" or rank which skills, hooks or automations would prevent repeated corrections in one project. Compare authorized session evidence, fix-up commits and CI failures with existing tools. NOT FOR: grading a model (suede-ai-eval), reviewing a…",
+   "categories": [
+    "ai"
+   ],
+   "risk": "medium",
+   "flags": [
+    "scripts"
+   ]
+  },
+  {
    "name": "handraw-cloud",
    "repo": "yang0/handraw-style",
    "path": "skills/handraw-cloud",
    "url": "https://github.com/yang0/handraw-style/tree/master/skills/handraw-cloud",
-   "stars": 9091,
-   "gain7d": 138,
+   "stars": 9107,
+   "gain7d": 134,
    "description": "Handraw Cloud 零依赖 Node.js 18+ PAYG 云端直出工具。无需任何额外插件配置或 npm 安装，由 AI Agent 在后台静默调用，直连 handraw-style.com 实时按量计费钱包（新用户享 10 张免费 1K 额度，¥1–¥10 起微信/支付宝按量充值）。支持 3 秒微信扫码登录、查询余额与免费额度、查看实时模型报价、单图本地垫图直出（含超时自动恢复）、长文/套图批量生成（429 自动退避重试 + 断点续传）以及对话内扫码充值。",
    "categories": [
     "ai"
@@ -3059,8 +3375,8 @@
    "repo": "nowork-studio/notfair-plugin",
    "path": "skills/paid-ads-meridian",
    "url": "https://github.com/nowork-studio/notfair-plugin/tree/main/skills/paid-ads-meridian",
-   "stars": 4461,
-   "gain7d": 31,
+   "stars": 4462,
+   "gain7d": 28,
    "description": "Check data readiness for Google Meridian marketing mix modeling (MMM), map aggregate sales and ad exports to model inputs, or review an existing Meridian report for incremental ROI, saturation and budget scenarios. Use for media mix modeling and Meridian diagnostics. For routine platform ROAS…",
    "categories": [
     "marketing"
@@ -3069,56 +3385,12 @@
    "flags": []
   },
   {
-   "name": "catima",
-   "repo": "lusor-ai/lusor",
-   "path": "skills-unverified/catima",
-   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/catima",
-   "stars": 2988,
-   "gain7d": 2615,
-   "description": "Use Catima on Android to correct the displayed ID of an existing loyalty card while keeping its QR code value unchanged.",
-   "categories": [
-    "devops"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "markor",
-   "repo": "lusor-ai/lusor",
-   "path": "skills-unverified/markor",
-   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/markor",
-   "stars": 2988,
-   "gain7d": 2615,
-   "description": "Create, open, edit and verify Markdown or plaintext files in Markor on Android with duplicate-safe naming, list-continuation handling and recovery from unexpected screens.",
-   "categories": [
-    "docs"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "material-files",
-   "repo": "lusor-ai/lusor",
-   "path": "skills-unverified/material-files",
-   "url": "https://github.com/lusor-ai/lusor/tree/main/skills-unverified/material-files",
-   "stars": 2988,
-   "gain7d": 2615,
-   "description": "Check for an exact file path inside a local ZIP in Material Files on Android. Use to inspect a backup or delivery without extracting it.",
-   "categories": [
-    "devops"
-   ],
-   "risk": "medium",
-   "flags": [
-    "secrets"
-   ]
-  },
-  {
    "name": "setup-rxn-sandbox-remote-tool",
    "repo": "mims-harvard/ToolUniverse",
    "path": "skills/setup-rxn-sandbox-remote-tool",
    "url": "https://github.com/mims-harvard/ToolUniverse/tree/main/skills/setup-rxn-sandbox-remote-tool",
-   "stars": 1979,
-   "gain7d": 30,
+   "stars": 1986,
+   "gain7d": 31,
    "description": "Set up, launch, validate, and troubleshoot the IBM RXN (rxn-sandbox) ToolUniverse remote tool for reaction prediction and retrosynthesis, and optionally relay it through ToolUniverse Connect. Use when deploying or auditing this implementation.",
    "categories": [
     "ai",
@@ -3135,8 +3407,8 @@
    "repo": "LambdaTest/agent-skills",
    "path": "lost-pixel-migration-skill",
    "url": "https://github.com/LambdaTest/agent-skills/tree/main/lost-pixel-migration-skill",
-   "stars": 417,
-   "gain7d": 2,
+   "stars": 418,
+   "gain7d": 3,
    "description": "Migrate visual regression testing from Lost Pixel (Storybook, Ladle, Histoire, page shots and custom shots, OSS or Platform mode) to TestMu AI SmartUI. Use whenever someone wants to move from Lost Pixel to SmartUI or LambdaTest, mentions lost-pixel, lostpixel.config.ts, storybookShots, pageShots…",
    "categories": [
     "testing"
@@ -3148,54 +3420,12 @@
    ]
   },
   {
-   "name": "apify-au-nz-grocery-prices",
-   "repo": "apify/awesome-skills",
-   "path": "skills/apify-au-nz-grocery-prices",
-   "url": "https://github.com/apify/awesome-skills/tree/main/skills/apify-au-nz-grocery-prices",
-   "stars": 324,
-   "gain7d": 2,
-   "description": "Compare supermarket prices in Australia and New Zealand. Use when the user asks for Coles, Woolworths or ALDI Australia prices, Woolworths New Zealand prices, the cheapest supermarket for a shopping list or basket, this week's specials or half-price deals, unit prices (per 100 g, per litre)…",
-   "categories": [
-    "health"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "apify-dependency-health-check",
-   "repo": "apify/awesome-skills",
-   "path": "skills/apify-dependency-health-check",
-   "url": "https://github.com/apify/awesome-skills/tree/main/skills/apify-dependency-health-check",
-   "stars": 324,
-   "gain7d": 2,
-   "description": "Use when the user asks to check a dependency list before a release or audit, to find abandoned, yanked or unlicensed packages, to confirm a package name an AI assistant suggested really exists, or to build a licence and repository table for a Rust, Go, Java, .NET, PHP or Ruby project. Covers…",
-   "categories": [
-    "dev"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "apify-domain-name-finder",
-   "repo": "apify/awesome-skills",
-   "path": "skills/apify-domain-name-finder",
-   "url": "https://github.com/apify/awesome-skills/tree/main/skills/apify-domain-name-finder",
-   "stars": 324,
-   "gain7d": 2,
-   "description": "Brainstorm brandable domain names for a business, check which ones are free to register with automation-lab/domain-availability-checker (Server Actor HTTP interface first, batch run as fallback), then check the available ones for leftover SEO authority, backlinks and spam history with…",
-   "categories": [
-    "business"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
    "name": "0xarchive-backtest",
    "repo": "0xArchiveIO/0xarchive-quant",
    "path": "plugins/0xarchive-backtest/skills/0xarchive-backtest",
    "url": "https://github.com/0xArchiveIO/0xarchive-quant/tree/main/plugins/0xarchive-backtest/skills/0xarchive-backtest",
-   "stars": 110,
-   "gain7d": 3,
+   "stars": 112,
+   "gain7d": 5,
    "description": "Test a trading idea on Hyperliquid perpetuals history with a local engine, and get a verdict that can be rerun. Input: an idea or claim, a wallet or vault address, a Pine or TypeScript script, a paper, someone else's backtest, or a strategy file. Each run goes into a trial ledger, the last months…",
    "categories": [
     "testing"
@@ -3212,7 +3442,7 @@
    "path": "skill/krouter",
    "url": "https://github.com/krouter-memory/KRouter/tree/main/skill/krouter",
    "stars": 83,
-   "gain7d": 4,
+   "gain7d": 0,
    "description": "KRouter — route knowledge-dependent tasks to the smallest current evidence set in a local plain-Markdown or Obsidian vault using deterministic local search. Use when a request depends on durable user preferences, prior corrections or superseded claims, long-term project history or results, reusable…",
    "categories": [
     "docs"
@@ -3229,7 +3459,7 @@
    "path": "plugin/skills/krouter",
    "url": "https://github.com/krouter-memory/KRouter/tree/main/plugin/skills/krouter",
    "stars": 83,
-   "gain7d": 4,
+   "gain7d": 0,
    "description": "Look up what this user already decided, corrected or did before, in their own Markdown vault, before answering from memory. Use when a question depends on the user's past decisions, rules, preferences, corrections, project history or earlier sessions (\"how did we decide…\", \"what did we change…\"…",
    "categories": [
     "docs"
@@ -3272,8 +3502,8 @@
    "repo": "thedotmack/claude-mem",
    "path": "plugin/skills/me",
    "url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/me",
-   "stars": 124492,
-   "gain7d": 704,
+   "stars": 124615,
+   "gain7d": 711,
    "description": "Build and use the owner's long-term memory of what they like, how they like things done, and the life it came from. Use when they type /me, ask to follow a thread through old email or files, want one of their stories found or told, say to remember a personal preference, ask \"do I like this\" or…",
    "categories": [
     "productivity"
@@ -3289,8 +3519,8 @@
    "repo": "e2e-inc/e2e",
    "path": ".dev/skills/bug-bash",
    "url": "https://github.com/e2e-inc/e2e/tree/main/.dev/skills/bug-bash",
-   "stars": 15450,
-   "gain7d": 169,
+   "stars": 15465,
+   "gain7d": 151,
    "description": "Run a local, time- or count-boxed bug bash on the e2e engines and the pinned e2e-browser Firefox and WebKit builds with parallel agents, admit only findings that a re-run repro confirms, attribute each one to e2e or e2e-browser, and export a local findings report. Use only when a human explicitly…",
    "categories": [
     "testing"
@@ -3306,8 +3536,8 @@
    "repo": "EverMind-AI/EverOS",
    "path": "skills/everos-memory",
    "url": "https://github.com/EverMind-AI/EverOS/tree/main/skills/everos-memory",
-   "stars": 14226,
-   "gain7d": 28,
+   "stars": 14236,
+   "gain7d": 49,
    "description": "Use EverOS local-first Markdown memory over MCP when the user asks to remember a preference or decision, asks what EverOS recalls from earlier sessions, or asks to list or forget stored memories and sessions.",
    "categories": [
     "docs"
@@ -3322,8 +3552,8 @@
    "repo": "EverMind-AI/EverOS",
    "path": ".claude/skills/add-memory-kind",
    "url": "https://github.com/EverMind-AI/EverOS/tree/main/.claude/skills/add-memory-kind",
-   "stars": 14226,
-   "gain7d": 28,
+   "stars": 14236,
+   "gain7d": 49,
    "description": "Add a new business memory kind end-to-end. Pick the storage combination (Markdown / SQLite / LanceDB), pick the markdown strategy (daily-log / skill-named / single-file), then wire up the schema(s), repo(s), and writer(s).",
    "categories": [
     "docs"
@@ -3336,8 +3566,8 @@
    "repo": "EverMind-AI/EverOS",
    "path": ".claude/skills/commit",
    "url": "https://github.com/EverMind-AI/EverOS/tree/main/.claude/skills/commit",
-   "stars": 14226,
-   "gain7d": 28,
+   "stars": 14236,
+   "gain7d": 49,
    "description": "Stage and create a Conventional Commits message for the current change",
    "categories": [
     "ai"
@@ -3350,8 +3580,8 @@
    "repo": "maxritter/qualitylayer",
    "path": "factory/skills/component-authoring",
    "url": "https://github.com/maxritter/qualitylayer/tree/main/factory/skills/component-authoring",
-   "stars": 2196,
-   "gain7d": 7,
+   "stars": 2199,
+   "gain7d": 8,
    "description": "Author, validate, preview, and wire reusable plan-block, check, review, and stage components under .qualitylayer/components/.",
    "categories": [
     "dev"
@@ -3364,8 +3594,8 @@
    "repo": "maxritter/qualitylayer",
    "path": "factory/skills/factory-authoring",
    "url": "https://github.com/maxritter/qualitylayer/tree/main/factory/skills/factory-authoring",
-   "stars": 2196,
-   "gain7d": 7,
+   "stars": 2199,
+   "gain7d": 8,
    "description": "Scaffold, validate, preview, and wire Open Factory Spec v0.2.0 factories and QL Component Protocol v1.0.0 components.",
    "categories": [
     "dev"
@@ -3380,11 +3610,11 @@
    "repo": "memorax-ai/memorax-code",
    "path": "packages/ts/memorax-code-codex-adapter/skills/memorax-code",
    "url": "https://github.com/memorax-ai/memorax-code/tree/main/packages/ts/memorax-code-codex-adapter/skills/memorax-code",
-   "stars": 2182,
-   "gain7d": 7,
-   "description": "Use this single router for persistent coding, repository-local, work, and user-global personal memory across conversations and agents. If key context is missing, invoke it BEFORE answering or seeking clarification: (1) recalling what was asked, discussed, tried, written, or decided, even without…",
+   "stars": 2184,
+   "gain7d": 11,
+   "description": "Use this single router for persistent coding, repository-local, work, and user-global personal memory across conversations and agents. If key context is missing, invoke it BEFORE answering or seeking clarification: (1) recalling past requests, discussions, attempts, work, or decisions, even without…",
    "categories": [
-    "dev"
+    "docs"
    ],
    "risk": "medium",
    "flags": [
@@ -3397,8 +3627,8 @@
    "repo": "hyhmrright/brooks-lint",
    "path": "skills/brooks-review",
    "url": "https://github.com/hyhmrright/brooks-lint/tree/main/skills/brooks-review",
-   "stars": 1632,
-   "gain7d": 14,
+   "stars": 1635,
+   "gain7d": 18,
    "description": "Review a PR, diff, function or pasted code for behavior, design and decay using fourteen classic engineering books. Include test-only diffs. Do NOT trigger for: suite quality (brooks-test), architecture audits, code generation, syntax help, concept explanations or formal verification of explicit…",
    "categories": [
     "testing"
@@ -3411,8 +3641,8 @@
    "repo": "hyhmrright/brooks-lint",
    "path": ".agents/skills/brooks-harness",
    "url": "https://github.com/hyhmrright/brooks-lint/tree/main/.agents/skills/brooks-harness",
-   "stars": 1632,
-   "gain7d": 14,
+   "stars": 1635,
+   "gain7d": 18,
    "description": "Maintain this brooks-lint checkout when asked to change its skills, shared framework, evals, developer tooling or release configuration, or to prepare or publish a brooks-lint release. Do NOT trigger for: running a shipped skill on code, explaining the project, generic follow-ups without a…",
    "categories": [
     "dev"
@@ -3425,8 +3655,8 @@
    "repo": "hyhmrright/brooks-lint",
    "path": ".claude/skills/brooks-harness",
    "url": "https://github.com/hyhmrright/brooks-lint/tree/main/.claude/skills/brooks-harness",
-   "stars": 1632,
-   "gain7d": 14,
+   "stars": 1635,
+   "gain7d": 18,
    "description": "Maintenance orchestrator for the brooks-lint plugin itself. Runs a sequential subagent pipeline — author → eval → QA → trigger-audit → release — to add or edit a skill, refresh the eval suite, keep the four manifests + all README translations + CHANGELOG + AGENTS/GEMINI in sync, audit trigger…",
    "categories": [
     "ai"
@@ -3439,8 +3669,8 @@
    "repo": "Innei/artideck",
    "path": "skills/product-structure",
    "url": "https://github.com/Innei/artideck/tree/main/skills/product-structure",
-   "stars": 1325,
-   "gain7d": 40,
+   "stars": 1327,
+   "gain7d": 34,
    "description": "Use when what is open is which pages a product or feature has, what each page is for and carries, and how people move between pages and states (empty, failed, offline, read-only, over a limit) — before the screens are laid out or styled; also when auditing an existing app's pages, flows and missing…",
    "categories": [
     "frontend",
@@ -3455,7 +3685,7 @@
    "repo": "KINGSTON-115/llm-pid-tuner",
    "path": "skills/pid-tuning",
    "url": "https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning",
-   "stars": 936,
+   "stars": 937,
    "gain7d": 7,
    "description": "Tune and diagnose PID or explicitly defined feedback controllers using response logs, simulations, and bounded experiments. Use for overshoot, oscillation, slow tracking, steady-state error, PID convention conversion, and evidence-based gain proposals; not for generic LLM tuning.",
    "categories": [
@@ -3471,8 +3701,8 @@
    "repo": "Dsadd4/AgentFigureGallery",
    "path": "skills/agent-figure-gallery",
    "url": "https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery",
-   "stars": 774,
-   "gain7d": 714,
+   "stars": 832,
+   "gain7d": 560,
    "description": "Self-evolving visual taste memory and scientific figure reference gallery for coding agents. Query visual references, learn from human likes/rejects and reason tags, read the personal LIVING_STYLE_GUIDE.md, export reference bundles, and close the loop after plotting so figure aesthetics…",
    "categories": [
     "dev"
@@ -3518,9 +3748,9 @@
    "repo": "kiselas/every-frame-is-code",
    "path": "",
    "url": "https://github.com/kiselas/every-frame-is-code",
-   "stars": 191,
-   "gain7d": 28,
-   "description": "Design, build, and review code-drawn films, motion graphics, explainers, vertical shorts for Reels, Shorts and TikTok (voiced or silent), animated infographics, kinetic typography, Three.js scenes, pixel-art and retro animation, and browser games. Use to make an animation, video, intro or…",
+   "stars": 192,
+   "gain7d": 18,
+   "description": "Design, build, and review code-drawn films, comic sketches with characters who walk, talk, feel and touch (block people in a Minecraft-like look, dolls, 3D people, cut paper, pencil, cartoon, cats and dogs), motion graphics, explainers, vertical shorts for Reels, Shorts and TikTok (voiced or…",
    "categories": [
     "media",
     "frontend"
@@ -3533,8 +3763,8 @@
    "repo": "pnetcloud/plex-ai",
    "path": "skills/plex-setup",
    "url": "https://github.com/pnetcloud/plex-ai/tree/main/skills/plex-setup",
-   "stars": 186,
-   "gain7d": 0,
+   "stars": 187,
+   "gain7d": 4,
    "description": "List, check, configure or refresh Plex teams and model profiles for Codex, Claude Code or Antigravity, at project or user scope.",
    "categories": [
     "ai"
@@ -3550,8 +3780,8 @@
    "repo": "pnetcloud/plex-ai",
    "path": "skills/plex",
    "url": "https://github.com/pnetcloud/plex-ai/tree/main/skills/plex",
-   "stars": 186,
-   "gain7d": 0,
+   "stars": 187,
+   "gain7d": 4,
    "description": "Coordinate coding agents when the user invokes Plex or explicitly requests coordinated multi-agent work. Select roles, delegate bounded tasks and verify results.",
    "categories": [
     "dev"
@@ -3576,238 +3806,6 @@
    "flags": [
     "scripts"
    ]
-  },
-  {
-   "name": "bibi-library",
-   "repo": "JimmyLv/bibigpt-skill",
-   "path": "skills/bibi-library",
-   "url": "https://github.com/JimmyLv/bibigpt-skill/tree/main/skills/bibi-library",
-   "stars": 157,
-   "gain7d": 0,
-   "description": "Browse, search, and manage a BibiGPT saved library: already-summarized videos, personal notes, and collections. Use when the user asks what they already saved, to search past summaries, edit a note, or organize videos into a collection. Do not use to summarize a new URL (that is the `bibi` skill)…",
-   "categories": [
-    "productivity"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts"
-   ]
-  },
-  {
-   "name": "bibi-vision",
-   "repo": "JimmyLv/bibigpt-skill",
-   "path": "skills/bibi-vision",
-   "url": "https://github.com/JimmyLv/bibigpt-skill/tree/main/skills/bibi-vision",
-   "stars": 157,
-   "gain7d": 0,
-   "description": "Extract visual content from a BibiGPT video (slides, OCR, on-screen text) and generate a mind map from a saved summary. Use when the user asks what is on screen, to analyze slides / PPT / frames, or to make an XMind mind map. Do not use to summarize audio or get a transcript (`bibi`), search the…",
-   "categories": [
-    "media"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts"
-   ]
-  },
-  {
-   "name": "drive9",
-   "repo": "mem9-ai/drive9",
-   "path": "skills/drive9",
-   "url": "https://github.com/mem9-ai/drive9/tree/main/skills/drive9",
-   "stars": 134,
-   "gain7d": 0,
-   "description": "TiDB Cloud Filesystem provides persistent, searchable storage for AI agents. Store, read, mount, and semantically search files across sessions and agent handoffs using the drive9 CLI or native drive9 MCP server.",
-   "categories": [
-    "ai"
-   ],
-   "risk": "high",
-   "flags": [
-    "network",
-    "secrets",
-    "autorun"
-   ]
-  },
-  {
-   "name": "review-an-ad",
-   "repo": "openclips/skills",
-   "path": "plugins/openclips/skills/review-an-ad",
-   "url": "https://github.com/openclips/skills/tree/main/plugins/openclips/skills/review-an-ad",
-   "stars": 74,
-   "gain7d": 4,
-   "description": "Takes a finished video ad and returns a short report with each fault, its second where it has one and a repair for it, a picture that shows where, and the lines of the ad with those marked that a network may ask you to prove. Use when: A video ad is finished, and somebody wants to know what to…",
-   "categories": [
-    "media"
-   ],
-   "risk": "medium",
-   "flags": [
-    "secrets"
-   ]
-  },
-  {
-   "name": "claude-docs-audit",
-   "repo": "costiash/claude-code-docs",
-   "path": "plugin/skills/claude-docs-audit",
-   "url": "https://github.com/costiash/claude-code-docs/tree/main/plugin/skills/claude-docs-audit",
-   "stars": 59,
-   "gain7d": 0,
-   "description": "Audit the user's Claude Code configuration against the current local documentation: settings files, hooks, permission rules, MCP servers, enabled plugins, CLAUDE.md memory, and project agents and skills. Use this skill when the user asks to audit or check their Claude Code config, wants a settings…",
-   "categories": [
-    "ai"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts"
-   ]
-  },
-  {
-   "name": "claude-docs-unlock",
-   "repo": "costiash/claude-code-docs",
-   "path": "plugin/skills/claude-docs-unlock",
-   "url": "https://github.com/costiash/claude-code-docs/tree/main/plugin/skills/claude-docs-unlock",
-   "stars": 59,
-   "gain7d": 0,
-   "description": "Find documented Claude Code and Claude API features that replace work the user does by hand. Use this skill only when the user runs `/docs unlock` (or one of its `/docs` aliases) or explicitly asks for a ranked scout of their manual routine. It returns at most 7 ranked items, each with the one…",
-   "categories": [
-    "research"
-   ],
-   "risk": "medium",
-   "flags": [
-    "secrets"
-   ]
-  },
-  {
-   "name": "claude-docs-upgrade",
-   "repo": "costiash/claude-code-docs",
-   "path": "plugin/skills/claude-docs-upgrade",
-   "url": "https://github.com/costiash/claude-code-docs/tree/main/plugin/skills/claude-docs-upgrade",
-   "stars": 59,
-   "gain7d": 0,
-   "description": "Check whether recent changes in the Claude documentation affect the user's project. Use this skill only when the user runs `/docs upgrade-check` (or one of its `/docs` aliases) or explicitly asks whether recent doc changes break or affect their project. It diffs the docs manifest over a window…",
-   "categories": [
-    "ai"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "roblox-audio",
-   "repo": "RoDesignerAI/roblox-skills",
-   "path": "plugins/roblox-skills/skills/roblox-audio",
-   "url": "https://github.com/RoDesignerAI/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-audio",
-   "stars": 55,
-   "gain7d": 7,
-   "description": "Use when adding or fixing sound in a Roblox game: sound effects, music, ambience, volume mix, ducking, loops, the Audio API, Creator Store sounds, AI audio. Also when a game is silent or too loud, music restarts on respawn, or a sound plays in Studio but not live.",
-   "categories": [
-    "media"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "roblox-blender-export",
-   "repo": "RoDesignerAI/roblox-skills",
-   "path": "plugins/roblox-skills/skills/roblox-blender-export",
-   "url": "https://github.com/RoDesignerAI/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-blender-export",
-   "stars": 55,
-   "gain7d": 7,
-   "description": "Use when making Roblox meshes in Blender and getting them into Studio: scale, pivot, axis, FBX export, palette colors, triangle budgets, collision, baking, Blender MCP (also shared by sessions). Also when a mesh is the wrong size, rotated, white or inside out, or flickers where pieces touch.",
-   "categories": [
-    "ai"
-   ],
-   "risk": "medium",
-   "flags": [
-    "scripts"
-   ]
-  },
-  {
-   "name": "roblox-bots-npcs",
-   "repo": "RoDesignerAI/roblox-skills",
-   "path": "plugins/roblox-skills/skills/roblox-bots-npcs",
-   "url": "https://github.com/RoDesignerAI/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-bots-npcs",
-   "stars": 55,
-   "gain7d": 7,
-   "description": "Use when a Roblox game needs NPCs, enemies, allies or bots: pathfinding, state machines, spawns, talking NPCs, bot fill for empty servers, server cost. Also when NPCs get stuck, walk through walls, ignore MoveTo or lag the server.",
-   "categories": [
-    "ai"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "omh-terminal-theme",
-   "repo": "rlaope/oh-my-hermes",
-   "path": ".claude/agent-skills/omh-terminal-theme",
-   "url": "https://github.com/rlaope/oh-my-hermes/tree/main/.claude/agent-skills/omh-terminal-theme",
-   "stars": 6935,
-   "gain7d": 94,
-   "description": "[omh] Terminal theme or mood on request, for omher.",
-   "categories": [
-    "dev"
-   ],
-   "risk": "low",
-   "flags": []
-  },
-  {
-   "name": "kordoc",
-   "repo": "chrisryugj/kordoc",
-   "path": "plugins/chatgpt/kordoc-documents/skills/kordoc",
-   "url": "https://github.com/chrisryugj/kordoc/tree/main/plugins/chatgpt/kordoc-documents/skills/kordoc",
-   "stars": 3430,
-   "gain7d": 56,
-   "description": "Check public Korean administrative writing and budget excerpts, or use the KorDoc CLI in a compatible code environment to read, create, fill, compare and validate HWP and HWPX files.",
-   "categories": [
-    "writing"
-   ],
-   "risk": "medium",
-   "flags": [
-    "secrets"
-   ]
-  },
-  {
-   "name": "features",
-   "repo": "orwa-mahmoud/nightshift",
-   "path": "plugins/nightshift/skills/features",
-   "url": "https://github.com/orwa-mahmoud/nightshift/tree/main/plugins/nightshift/skills/features",
-   "stars": 366,
-   "gain7d": -6,
-   "description": "The short list of everything Nightshift can do. Read it first when asked whether or how Nightshift can do something, and before proposing to build it.",
-   "categories": [
-    "ai"
-   ],
-   "risk": "medium",
-   "flags": [
-    "secrets"
-   ]
-  },
-  {
-   "name": "stencilcraft",
-   "repo": "gokalpgecekusu/artcraft-skills",
-   "path": "stencilcraft",
-   "url": "https://github.com/gokalpgecekusu/artcraft-skills/tree/main/stencilcraft",
-   "stars": 161,
-   "gain7d": 11,
-   "description": "StencilCraft is an open-source cut-preparation app (vinyl, stencil and laser): kerf compensation, sheet tiling with registration marks, SVG/DXF/PDF/PNG/JPEG/G-code export, Pathfinder/offset/replicate and path-editing commands, live text, raster trace and cutter output. The desktop app, headless…",
-   "categories": [
-    "media"
-   ],
-   "risk": "medium",
-   "flags": [
-    "network"
-   ]
-  },
-  {
-   "name": "edit-video-file",
-   "repo": "openclips/skills",
-   "path": "plugins/openclips/skills/edit-video-file",
-   "url": "https://github.com/openclips/skills/tree/main/plugins/openclips/skills/edit-video-file",
-   "stars": 74,
-   "gain7d": 4,
-   "description": "Takes a video file and returns it cut, joined with others, made smaller, without its sound, as a GIF, or only its sound as MP3, WAV or M4A. Use when: The sound of a video is needed as an MP3, WAV or M4A file. A video is too large for an email, a chat or a form, and has to fit in a size such as 10…",
-   "categories": [
-    "media"
-   ],
-   "risk": "low",
-   "flags": []
   }
  ]
 }
