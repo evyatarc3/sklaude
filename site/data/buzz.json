@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:23:18.209Z",
+  "generatedAt": "2027-01-01T11:33:23.319Z",
   "items": [
     {
       "title": "If using Opus 5.6, check your projects and skills with a different provider",
@@ -146,6 +146,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+      "url": "https://news.ycombinator.com/item?id=51143507",
+      "discussion": "https://news.ycombinator.com/item?id=51143507",
+      "points": 6,
+      "comments": 0,
+      "date": "2027-01-01",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
       "url": "https://codefloe.com/yeikoff/pipiti",
       "discussion": "https://news.ycombinator.com/item?id=50733633",
@@ -263,6 +272,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Show HN: Agent skill to write in E-Prime and split observations vs. assumptions",
+      "url": "https://github.com/eliyastein/eprime.md",
+      "discussion": "https://news.ycombinator.com/item?id=51138674",
+      "points": 4,
+      "comments": 0,
+      "date": "2026-12-31",
+      "source": "Hacker News"
+    },
+    {
       "title": "Show HN: PiChamber, one Pi coding agent session on desktop, browser and phone",
       "url": "https://github.com/RyderAsKing/PiChamber",
       "discussion": "https://news.ycombinator.com/item?id=50814377",
@@ -287,15 +305,6 @@
       "points": 3,
       "comments": 3,
       "date": "2026-12-18",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: GTM Skills – open-source go-to-market skills for Claude Code",
-      "url": "https://github.com/getrunbase/gtm-skills",
-      "discussion": "https://news.ycombinator.com/item?id=50714430",
-      "points": 3,
-      "comments": 0,
-      "date": "2026-12-01",
       "source": "Hacker News"
     },
     {
@@ -359,6 +368,15 @@
       "points": 3,
       "comments": 0,
       "date": "2026-12-04",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Catervas- Each project gets a separate agent with unique skills and connectors",
+      "url": "https://github.com/abdshaat/Catervas",
+      "discussion": "https://news.ycombinator.com/item?id=51025416",
+      "points": 3,
+      "comments": 1,
+      "date": "2026-12-23",
       "source": "Hacker News"
     },
     {
