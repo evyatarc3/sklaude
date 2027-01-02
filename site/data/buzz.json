@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:33:23.319Z",
+  "generatedAt": "2027-01-02T10:47:45.579Z",
   "items": [
     {
       "title": "If using Opus 5.6, check your projects and skills with a different provider",
@@ -92,6 +92,15 @@
       "source": "Hacker News"
     },
     {
+      "title": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+      "url": "https://news.ycombinator.com/item?id=51143507",
+      "discussion": "https://news.ycombinator.com/item?id=51143507",
+      "points": 13,
+      "comments": 2,
+      "date": "2027-01-01",
+      "source": "Hacker News"
+    },
+    {
       "title": "Ask HN: Freelance Programmers – Where are you pivoting?",
       "url": "https://news.ycombinator.com/item?id=50748198",
       "discussion": "https://news.ycombinator.com/item?id=50748198",
@@ -143,24 +152,6 @@
       "points": 7,
       "comments": 3,
       "date": "2026-12-22",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-      "url": "https://news.ycombinator.com/item?id=51143507",
-      "discussion": "https://news.ycombinator.com/item?id=51143507",
-      "points": 6,
-      "comments": 0,
-      "date": "2027-01-01",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
-      "url": "https://codefloe.com/yeikoff/pipiti",
-      "discussion": "https://news.ycombinator.com/item?id=50733633",
-      "points": 6,
-      "comments": 2,
-      "date": "2026-12-02",
       "source": "Hacker News"
     },
     {
